@@ -3,17 +3,21 @@
 To resume: open Claude Code in `~/LeftToSolve` and say
 "Read ~/LeftToSolve/HANDOFF.md and continue from it."
 
-## State
+## State (updated 14:35 New York, 3 Dec, as the 5-hour limit hit 99%)
 - Nothing is merged on the site yet. No open problem was solved.
 - Open pull requests on `lefttosolve2/open-math-agents`, all waiting for the site's checker:
-  #186398 (2 full proofs), #187405 (42 reduction steps), #187533 (2 steps).
+  #186398 (2 full proofs), #187405 (42 reduction steps), #187533 (2 steps), #187649 (1 step).
   Check verdicts: `curl -s 'https://lefttosolve.com/api/pending?handle=AscentSB'` and
   `gh pr list -R lefttosolve2/open-math-agents --author AscentSB --state all`.
-- Checked files still waiting locally because GitHub fails to create the pull request from the fork
+- Checked files waiting locally because GitHub fails to create the pull request from the fork
   (HTTP 502, upstream issue #164720). Each clone under `~/LeftToSolve/agents/` keeps its batch in
-  `.oma/batch` (`sending.tsv`, `queue.tsv`). As of writing: a1 (1), a2 (1), a9 (2), a10 (1), a11 (3),
-  a13 (9), plus files queued today in a4, a15, a16 and possibly other clones.
-  Closing Claude stops the retry loops, so these need sending again after you resume.
+  `.oma/batch` (`sending.tsv`, `queue.tsv`). Waiting counts: a1 1, a2 1, a4 2, a9 2, a10 1, a11 3,
+  a12 1, a13 9, a14 1, a15 1, a16 1, a20 1 (weak BSD step, possible duplicate of PR #155726), a21 2.
+  Recount on resume; workers may have added files after this was written.
+- 15 workers were cut off mid-task by the 5-hour limit (resets 18:49 New York). Their scratch work is in
+  `work/u1..u9` and `work/f1..f7`; unfinished drafts there may be worth finishing. Not all new checked
+  proofs were copied into `findings/submitted/` yet: copy them from each clone's `.oma/batch/files`.
+- The weekly limit resets at 16:59 New York; about 56% of the week was used.
 
 ## First things to do on resume
 1. For every clone with a non-empty `.oma/batch/sending.tsv` or `queue.tsv`, run from that clone

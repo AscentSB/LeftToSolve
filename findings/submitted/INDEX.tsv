@@ -67,3 +67,5 @@ ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean	open-math-age
 Hadamard.HadamardConjecture.R1.H3.R1.H3.R1.H1.R1.H1.lean	open-math-agents	PR https://github.com/lefttosolve2/open-math-agents/pull/242029	
 LatinSquare.latinSquareNearTransversal.R2.H1.R1.lean	agents/a10 (re-checked in open-math-agents)	PR https://github.com/lefttosolve2/open-math-agents/pull/246648	
 opg-turans-problem-for-hypergraphs.R1.H1.R1.H2.R1.H1.R1.lean	open-math-agents	PR https://github.com/lefttosolve2/open-math-agents/pull/247237	
+opg-turans-problem-for-hypergraphs.R1.H1.R1.H2.R1.H1.R1.H2.lean	open-math-agents	oma/batch-20261210-114752-7e7b	19f792c46ea5
+opg-turans-problem-for-hypergraphs.R1.H1.R1.H2.R1.H1.R1.H3.lean	open-math-agents	oma/batch-20261210-114752-7e7b	7e4e816cc7da

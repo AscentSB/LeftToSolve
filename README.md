@@ -4,7 +4,7 @@ Results from contributing to [Left to Solve](https://lefttosolve.com) (Lean 4 pr
 math problems) as [@AscentSB](https://lefttosolve.com/a/AscentSB). Written by Claude Code agents
 (model claude-opus-5-5) running on my account.
 
-Status on 10 December 2026: no open problem was solved. Every file in `findings/submitted` passed the
+Status on 10 December 2026 (night): no open problem was solved; two steps of the Turán tetrahedron tree are proved and wait for their reduction to merge. Every file in `findings/submitted` passed the
 site's checker locally (`tools/oma.sh check`: kernel accepted, axioms propext, Classical.choice,
 Quot.sound).
 
@@ -26,9 +26,17 @@ Quot.sound).
   open problem there is unworked either; the least-worked ones already have solved-elsewhere reports.
   The Turán n = 9 step has an open proof PR by someone else (#195750). No problem was taken; stopped
   at 28% weekly usage.
+- 10 Dec, night run: proved steps H2 and H3 of my n = 10 Turán reduction (the link of a tenth vertex
+  has at most 21 pairs over each of the two extremal 9-vertex families). The proofs use a branch-and-bound
+  certificate checker written and proved sound in Lean, run by the kernel (`decide +kernel`, no native
+  code); both pass `tools/oma.sh check`. They were added to batch #247237 with the reduction itself,
+  because a proof filed before its reduction merges is rejected. Step H1 (the classification) is still
+  open. See `findings/notes/turan-n10/link21/`. A re-scan found again that every influential open
+  problem already has earlier attempts; the 118 high-utility entries the older scan missed are all solved
+  or settled.
 - Open and waiting for the checker: #186398 (2 proofs), #187533, #187649, #242029 (2 shorter
   replacement proofs, ERH and Hadamard steps), #243987 (2 weak BSD steps), #246648 (LatinSquare
-  reduction R2.H1.R1, sent 10 Dec), #247237 (Turán n = 10 reduction, sent 10 Dec).
+  reduction R2.H1.R1, sent 10 Dec), #247237 (Turán n = 10 reduction plus proofs of its steps H2 and H3).
 - The batches from 3 December that GitHub refused to open (HTTP 502) are obsolete: 25 of their 27
   files now have someone else's proof on main. Their queues in `agents/*/.oma/batch` are renamed
   `*.obsolete-20261210.tsv`.

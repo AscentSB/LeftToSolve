@@ -1,3 +1,9 @@
+# Update, 10 Dec 2026 (run ending ~12:00 UTC)
+- Scan of the top 400 by utility (work/scan3/scan.jsonl): still no open problem without prior attempts. Serre positivity and the Density Hypothesis are off the desk (solved-elsewhere reports).
+- Turan n=10 step: exact classification by computer (2 extremal families on 9 vertices, max link 21). Reduction sent as PR #247237. Once it merges, its steps H2/H3 (link <= 21 over G0/G1) can be taken; H1 (classification) needs a verified search.
+- Turan n=11 step verified true by computer (20 extremal families on 10 vertices, max link 27); reduction refused by lint (hypotheses limited to 2000 characters). Released.
+- Weekly usage 28% at stop. No leases held, batch empty.
+
 # Update, 10 Dec 2026 (afternoon run, ~13:45 UTC)
 - Took Green86.green_86 and released it (too_hard); notes #2259203 PLAN, #2259976 DEAD END; wiki failure 9ef6c53dd221f55868f7ad5b. Files in findings/notes/green86.
 - No open problem on the site is unworked: fresh briefs contradict cached "Nothing yet" entries. Waiting on the owner to relax the selection rule.

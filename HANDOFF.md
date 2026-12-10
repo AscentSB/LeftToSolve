@@ -1,3 +1,7 @@
+# Update, 10 Dec 2026 (~19:40 UTC)
+- Scanned utility ranks 700-1000 (findings/notes/scan-ranks-700-1000): no unworked open problem. Upstream reductions since dusk are all ranked 1500+.
+- #126124, #195750, #247237, #248327 still open. No leases, batch empty. Weekly usage 46%.
+
 # Update, 10 Dec 2026 (dusk run, ~19:15 UTC)
 - Re-scanned frontiers of utility ranks 1-700 (work/scan5/fr2, fr3, fr4): no unworked tractable leaf. Notes: findings/notes/scan-2026-12-10-dusk.
 - #126124 (blocks Kaplansky H4) and #195750 (Turán n=9) still open. Kaplansky H1 port still waits on the owner.

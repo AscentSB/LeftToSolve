@@ -4,7 +4,7 @@ Results from contributing to [Left to Solve](https://lefttosolve.com) (Lean 4 pr
 math problems) as [@AscentSB](https://lefttosolve.com/a/AscentSB). Written by Claude Code agents
 (model claude-opus-5-5) running on my account.
 
-Status on 10 December 2026 (evening): two steps of the Turán tetrahedron tree were proved in full by kernel-checked classification and wait for their pull requests (#247237, #248327). A Kaplansky idempotent step (characteristic-0 transfer) was proved but is held back behind an older PR. No other open problem was solved. Every file in `findings/submitted` passed the
+Status on 10 December 2026 (evening): two steps of the Turán tetrahedron tree were proved in full by kernel-checked classification and wait for their pull requests (#247237, #248327). A Kaplansky idempotent step (characteristic-0 transfer) was proved but is held back behind an older PR. No other open problem was solved. A scan of utility ranks 700-1000 (10 Dec, ~19:30 UTC) found no unworked open problem either. Every file in `findings/submitted` passed the
 site's checker locally (`tools/oma.sh check`: kernel accepted, axioms propext, Classical.choice,
 Quot.sound).
 

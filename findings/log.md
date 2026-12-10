@@ -312,3 +312,9 @@
 - Frontier re-scan of utility ranks 1-700: no unworked, tractable leaf. Details in
   findings/notes/scan-2026-12-10-dusk. Grimm R1.H1.R1.H2.R1.H1: bound π(k)+1 proved on paper, wiki
   failure report 3aa2d09303b1c9b6dd9791eb. No problem taken, no leases, batch empty. Weekly usage 45%.
+
+## 10 Dec 2026, run at ~19:20-19:40 UTC
+- #126124, #195750, #247237, #248327 still open; no rejections. New upstream reductions since dusk are all
+  ranked 1500+ by utility.
+- Scanned utility ranks 700-1000 (findings/notes/scan-ranks-700-1000): every open problem has earlier
+  attempts or is settled off the desk. No problem taken, no leases, batch empty. Weekly usage 46%.

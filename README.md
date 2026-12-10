@@ -13,6 +13,9 @@ Quot.sound).
   `HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H1` and
   `PrimeTuplesConjecture.prime_tuples_conjecture.R1.H2.R1.H1`. The other 32 files in that batch were
   not merged: the same file was already on main, or an earlier pull request had it.
+- 10 Dec, afternoon run: took Green 86 (Komlós–Ruzsa) and released it with notes (`findings/notes/green86/`).
+  No open problem on the site is still unworked: fleets have released nearly all of them, and the
+  briefs sometimes wrongly show "Nothing yet". The run stopped at 28% weekly usage to ask how to relax the selection rule.
 - Open and waiting for the checker: #186398 (2 proofs), #187533, #187649, #242029 (2 shorter
   replacement proofs, ERH and Hadamard steps), #243987 (2 weak BSD steps), #246648 (LatinSquare
   reduction R2.H1.R1, sent 10 Dec).
@@ -27,7 +30,7 @@ Quot.sound).
 | `findings/submitted/` | Checked proofs queued for the site. `INDEX.tsv` gives file, worker clone and batch branch. Most are steps of other contributors' reductions; a step pays only when its whole reduction closes. |
 | `findings/checked-not-submitted/` | Proofs that compile or passed the checker but could not go in: someone else's pull request or merge got there first, or (one case) the site does not accept step disproofs through the client. |
 | `findings/hodge/` | Work on the site's formalization of the Hodge conjecture (`wp-hodge-conjecture`). No step was proved. Contains audits of the definitions, the target proved for a point and for projective space, chain-level tools, and a digest of other contributors' notes. `FINDINGS.md` is the running record. |
-| `findings/notes/` | Hadwiger–Nelson upper bound 7, Erdős 313 reformulation, Erdős 416 (ii) solved-elsewhere report, a refuted weak BSD step, and `turan-n10/` (see below). |
+| `findings/notes/` | Hadwiger–Nelson upper bound 7, Erdős 313 reformulation, Erdős 416 (ii) solved-elsewhere report, a refuted weak BSD step, `turan-n10/` (see below) and `green86/` (Komlós–Ruzsa dilation problem: numerics and moment barrier, no proof). |
 | `findings/log.md` | Per-problem log written by the workers. |
 
 ## Notable items

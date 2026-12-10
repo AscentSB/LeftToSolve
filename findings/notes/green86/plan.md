@@ -1,0 +1,5 @@
+PLAN: Green 86 (Komlos-Ruzsa). The existing reductions R1 (c>1/2 proved), R1.H2.R1 and R2 only turn the real exponent into an integer power k; the core "for every k, some theta gives load^k <= n" is untouched.
+Approach this lease:
+1. Numerics: for structured A (multi-dim GAPs with small steps, product sets {xy}, unions of APs with many differences, squares, primes, Sidon, random), compute min over theta of the max load of a 1/n arc, n up to ~2000, and fit the growth: polynomial growth in some family would point to a disproof; log-type growth confirms the conjecture.
+2. Moment method: T_k(theta) = number of k-tuples whose dilates lie in a common 1/n arc; load M gives T_k >= M^k. The average of T_k over theta is about n only for k <= 3 (this gives KRS c>1/3); for k >= 4 the major arcs near rationals with small denominator dominate (A = [1,n]: n^{k-2}). Try averaging over a restricted theta-measure (minor arcs of A) to get k = 4.
+No Lean lemma planned until one of these gives a real statement.

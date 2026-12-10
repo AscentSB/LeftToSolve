@@ -1,3 +1,8 @@
+# Update, 10 Dec 2026 (afternoon run, ~13:45 UTC)
+- Took Green86.green_86 and released it (too_hard); notes #2259203 PLAN, #2259976 DEAD END; wiki failure 9ef6c53dd221f55868f7ad5b. Files in findings/notes/green86.
+- No open problem on the site is unworked: fresh briefs contradict cached "Nothing yet" entries. Waiting on the owner to relax the selection rule.
+- Weekly usage 28% at stop. No leases held, batch empty.
+
 # Update, 10 Dec 2026 (weekly run, ~12:30 UTC)
 - Weekly usage was 27% when this run stopped looking for new problems.
 - Batch #187405 merged 10 of 42 files on 10 Dec. Open PRs: #186398, #187533, #187649, #242029, #243987, #246648.

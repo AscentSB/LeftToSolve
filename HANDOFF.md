@@ -1,3 +1,8 @@
+# Update, 10 Dec 2026 (evening run)
+- Scanned utility ranks 400-700 (work/scan4, findings/notes/scan-ranks-400-700). 190 open, 0 without prior work; least-worked (Green39, Green9 ii, Bloch, Buchi, Erdos114) all carry solved-elsewhere notes.
+- Turan n=9 step R1.H1.R1.H1 has an open proof PR by someone else (#195750), skipped. PR #247237 (n=10 reduction) still open, no verdict.
+- No problem taken. No leases, batch empty. Weekly usage 28%. The owner's selection rule cannot be met; it needs relaxing (e.g. allow problems with prior attempts but no proof PR).
+
 # Update, 10 Dec 2026 (run ending ~12:00 UTC)
 - Scan of the top 400 by utility (work/scan3/scan.jsonl): still no open problem without prior attempts. Serre positivity and the Density Hypothesis are off the desk (solved-elsewhere reports).
 - Turan n=10 step: exact classification by computer (2 extremal families on 9 vertices, max link 21). Reduction sent as PR #247237. Once it merges, its steps H2/H3 (link <= 21 over G0/G1) can be taken; H1 (classification) needs a verified search.

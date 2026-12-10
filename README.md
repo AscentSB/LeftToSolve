@@ -22,6 +22,10 @@ Quot.sound).
   into that classification and the two link bounds (`main` proved in Lean): #247237. The n = 11 step
   is also verified by computer (20 extremal families on 10 vertices, max link 27), but its reduction
   is too long for the site's 2000-character limit on hypotheses. See `findings/notes/turan-n10/`.
+- 10 Dec, evening run: scanned utility ranks 400 to 700 (`findings/notes/scan-ranks-400-700/`). No
+  open problem there is unworked either; the least-worked ones already have solved-elsewhere reports.
+  The Turán n = 9 step has an open proof PR by someone else (#195750). No problem was taken; stopped
+  at 28% weekly usage.
 - Open and waiting for the checker: #186398 (2 proofs), #187533, #187649, #242029 (2 shorter
   replacement proofs, ERH and Hadamard steps), #243987 (2 weak BSD steps), #246648 (LatinSquare
   reduction R2.H1.R1, sent 10 Dec), #247237 (Turán n = 10 reduction, sent 10 Dec).

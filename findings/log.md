@@ -306,3 +306,9 @@
 2026-12-10T13:45Z main scan: no open problem is unworked. Fresh briefs for every candidate that cached briefs showed as "Nothing yet" (Green86, Erdos302.parts.i, Erdos805.parts.ii, OeisA185150, Erdos317) list 2 to 25 earlier releases; the brief's "WHAT OTHERS TRIED HERE" sometimes wrongly shows "Nothing yet". Erdos60, opg hypercube crossing number, wp-monomial, riemannZeta.simple_prop_lt carry solved-elsewhere notes. Stopped taking problems and asked the owner how to relax the selection rule.
 2026-12-10T16:06Z main Turán R1.H1.R1.H2.R1.H1.R1.H1 proved (in PR #247237) and R1.H1.R1.H2.R1.H2 proved (PR #248327); kernel-checked vertex-extension classification
 2026-12-10T16:39Z main Kaplansky.idempotent_conjecture.R1.H2.R1.H1.R1.H4 proved (check ACCEPTED, 2526 chars) but not sent: older PR #126124 (3068 chars, no CI for 10 days) goes first; file in findings/checked-not-submitted; send as shorter replacement once #126124 merges, or as is if it is rejected
+
+## 10 Dec 2026, dusk run (~18:15-19:15 UTC)
+- No rejected PRs. #126124 still open (Kaplansky H4 stays held); #195750 still open (Turán n = 9).
+- Frontier re-scan of utility ranks 1-700: no unworked, tractable leaf. Details in
+  findings/notes/scan-2026-12-10-dusk. Grimm R1.H1.R1.H2.R1.H1: bound π(k)+1 proved on paper, wiki
+  failure report 3aa2d09303b1c9b6dd9791eb. No problem taken, no leases, batch empty. Weekly usage 45%.

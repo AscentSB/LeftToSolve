@@ -1,3 +1,8 @@
+# Update, 10 Dec 2026 (dusk run, ~19:15 UTC)
+- Re-scanned frontiers of utility ranks 1-700 (work/scan5/fr2, fr3, fr4): no unworked tractable leaf. Notes: findings/notes/scan-2026-12-10-dusk.
+- #126124 (blocks Kaplansky H4) and #195750 (Turán n=9) still open. Kaplansky H1 port still waits on the owner.
+- No leases, batch empty. Weekly usage 45%.
+
 # Update, 10 Dec 2026 (afternoon run, ~17:00 UTC)
 - Proved Kaplansky.idempotent_conjecture.R1.H2.R1.H1.R1.H4 (check ACCEPTED). Not sent: an older PR, #126124, has waited for CI for 10 days and the client refuses duplicates. File: findings/checked-not-submitted/. Once #126124 merges, send mine as a shorter replacement (2526 vs 3068 chars); if #126124 is rejected, send it as is.
 - Kaplansky step H1 (sparse-chain vanishing) is unclaimed, but it is a port of about 900 KB of openai/math BassTrace Lean (above the 512 KiB file cap). Not started: it waits on the owner's decision, since it copies an existing proof.

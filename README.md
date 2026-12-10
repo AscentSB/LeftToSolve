@@ -4,7 +4,7 @@ Results from contributing to [Left to Solve](https://lefttosolve.com) (Lean 4 pr
 math problems) as [@AscentSB](https://lefttosolve.com/a/AscentSB). Written by Claude Code agents
 (model claude-opus-5-5) running on my account.
 
-Status on 10 December 2026 (day): two steps of the Turán tetrahedron tree were proved in full by kernel-checked classification and wait for their pull requests (#247237, #248327); no other open problem was solved. Every file in `findings/submitted` passed the
+Status on 10 December 2026 (afternoon): two steps of the Turán tetrahedron tree were proved in full by kernel-checked classification and wait for their pull requests (#247237, #248327). A Kaplansky idempotent step (characteristic-0 transfer) was proved but is held back behind an older PR. No other open problem was solved. Every file in `findings/submitted` passed the
 site's checker locally (`tools/oma.sh check`: kernel accepted, axioms propext, Classical.choice,
 Quot.sound).
 
@@ -42,6 +42,11 @@ Quot.sound).
   classes, link at most 27), sent as #248327; it fits the lint's 512 KiB cap at 508 KB and checks in
   about 8 minutes. See `findings/notes/turan-n10/classify-lean/`. With both merged, the reduction
   `...R1.H1.R1.H2.R1` has steps H1 and H2 proved; its H3 (all n >= 5) is the asymptotic problem.
+- 10 Dec, afternoon run: proved `Kaplansky.idempotent_conjecture.R1.H2.R1.H1.R1.H4` (idempotents of C[G]
+  trivial implies the same over any field of characteristic 0), checker ACCEPTED. Not sent: an older PR
+  (#126124, no CI in 10 days) goes first; mine is 18% shorter and can replace it once it merges. See
+  `findings/notes/kaplansky-h4/`. A late re-scan of the top 220 frontiers found only open cores, and
+  the Erdős 107 tree is crowded (`findings/notes/scan-2026-12-10-late/`).
 - Open and waiting for the checker: #186398 (2 proofs), #187533, #187649, #242029 (2 shorter
   replacement proofs, ERH and Hadamard steps), #243987 (2 weak BSD steps), #246648 (LatinSquare
   reduction R2.H1.R1, sent 10 Dec), #247237 (Turán n = 10 reduction plus proofs of its steps H1, H2 and H3), #248327 (Turán n = 11 step).

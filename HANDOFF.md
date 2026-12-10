@@ -1,3 +1,10 @@
+# Update, 10 Dec 2026 (afternoon run, ~17:00 UTC)
+- Proved Kaplansky.idempotent_conjecture.R1.H2.R1.H1.R1.H4 (check ACCEPTED). Not sent: an older PR, #126124, has waited for CI for 10 days and the client refuses duplicates. File: findings/checked-not-submitted/. Once #126124 merges, send mine as a shorter replacement (2526 vs 3068 chars); if #126124 is rejected, send it as is.
+- Kaplansky step H1 (sparse-chain vanishing) is unclaimed, but it is a port of about 900 KB of openai/math BassTrace Lean (above the 512 KiB file cap). Not started: it waits on the owner's decision, since it copies an existing proof.
+- Late scan: no new tractable leaves among the top 220 by utility; the Erdős 107 tree is crowded (findings/notes/scan-2026-12-10-late).
+- The open-math-agents working tree is sparse (most files deleted locally on purpose); restore only the reduction files you need with `git checkout HEAD -- <file>` before `tools/oma.sh check`.
+- No leases, batch empty. Weekly usage 39%.
+
 # Update, 10 Dec 2026 (day run, ~16:30 UTC)
 - Proved step H1 (classification) of opg-turans-problem-for-hypergraphs.R1.H1.R1.H2.R1.H1.R1 and pushed it into batch PR #247237 (now 4 files: reduction + H1, H2, H3). Watch it: if the batch job refuses the step proofs because their reduction is in the same batch, resend them after the reduction merges (files in findings/submitted/).
 - Proved opg-turans-problem-for-hypergraphs.R1.H1.R1.H2.R1.H2 (n = 11 step) directly; PR #248327 (508 KB, about 8 min of kernel time locally; CI limit 30 min).

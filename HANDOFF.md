@@ -1,3 +1,7 @@
+# Update, 10 Dec 2026 (~21:00 UTC)
+- Scanned utility ranks 1400-2000 (findings/notes/scan-ranks-1400-2000): no unworked open problem (Erdős 789 only looks untouched; wiki failure report, open value problem). Nothing taken.
+- No leases, batch empty. Weekly usage 50%.
+
 # Update, 10 Dec 2026 (~20:20 UTC)
 - Scanned utility ranks 1000-1400 and the 311 open leaves of their trees (findings/notes/scan-ranks-1000-1400): 165 leaves never attempted, all open cores or searches too large to check. Nothing taken.
 - Grimm H1 step is equivalent to "odd part of lcm(1..k-1) is never 2^c - 1" (wiki failure a3291874e42746b708742cf5); its tree still needs a Baker/ABC open core.

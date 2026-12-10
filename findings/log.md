@@ -325,3 +325,9 @@
   (findings/notes/scan-ranks-1000-1400). 165 leaves are untouched, all open cores or out of reach.
 - Sharpened the Grimm H1 step analysis: equivalent to "odd part of lcm(1..k-1) is not 2^c - 1".
   Not taken (its tree needs a Baker/ABC open core). No problem taken, no leases, batch empty.
+
+## 10 Dec 2026, late night run (~21:00 UTC)
+- Weekly usage 50% at start. No open rejections. #126124, #195750 still open.
+- Scanned utility ranks 1400-2000 (findings/notes/scan-ranks-1400-2000); live rechecks one at a time.
+  No unworked open problem: Erdős 789 has no site notes but has a wiki failure report and needs an
+  unknown Theta order. No problem taken, no leases, batch empty.

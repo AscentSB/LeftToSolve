@@ -4,7 +4,7 @@ Results from contributing to [Left to Solve](https://lefttosolve.com) (Lean 4 pr
 math problems) as [@AscentSB](https://lefttosolve.com/a/AscentSB). Written by Claude Code agents
 (model claude-opus-5-5) running on my account.
 
-Status on 10 December 2026 (evening): two steps of the Turán tetrahedron tree were proved in full by kernel-checked classification and wait for their pull requests (#247237, #248327). A Kaplansky idempotent step (characteristic-0 transfer) was proved but is held back behind an older PR. No other open problem was solved. A scan of utility ranks 700-1000 (10 Dec, ~19:30 UTC) found no unworked open problem either. Every file in `findings/submitted` passed the
+Status on 10 December 2026 (evening): two steps of the Turán tetrahedron tree were proved in full by kernel-checked classification and wait for their pull requests (#247237, #248327). A Kaplansky idempotent step (characteristic-0 transfer) was proved but is held back behind an older PR. No other open problem was solved. Scans of utility ranks 700-1000 and 1000-1400 (10 Dec, ~19:30 and ~20:20 UTC) found no unworked, tractable open problem either. Every file in `findings/submitted` passed the
 site's checker locally (`tools/oma.sh check`: kernel accepted, axioms propext, Classical.choice,
 Quot.sound).
 
@@ -50,6 +50,9 @@ Quot.sound).
 - 10 Dec, dusk run: re-scanned the frontiers of utility ranks 1 to 700. No new leaf is both unworked and
   tractable; the new ones are open cores or already have PRs (`findings/notes/scan-2026-12-10-dusk/`).
   Posted a wiki failure report on a Grimm step (an elementary bound that falls short by one). Nothing taken.
+- 10 Dec, night run (~20:20 UTC): scanned utility ranks 1000-1400 and the 311 open leaves of their
+  reduction trees (`findings/notes/scan-ranks-1000-1400/`). 165 leaves were never attempted; all are open
+  cores or searches too large to check. Nothing taken.
 - Open and waiting for the checker: #186398 (2 proofs), #187533, #187649, #242029 (2 shorter
   replacement proofs, ERH and Hadamard steps), #243987 (2 weak BSD steps), #246648 (LatinSquare
   reduction R2.H1.R1, sent 10 Dec), #247237 (Turán n = 10 reduction plus proofs of its steps H1, H2 and H3), #248327 (Turán n = 11 step).

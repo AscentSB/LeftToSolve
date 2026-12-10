@@ -318,3 +318,10 @@
   ranked 1500+ by utility.
 - Scanned utility ranks 700-1000 (findings/notes/scan-ranks-700-1000): every open problem has earlier
   attempts or is settled off the desk. No problem taken, no leases, batch empty. Weekly usage 46%.
+
+## 10 Dec 2026, run at ~19:45-20:20 UTC
+- Weekly usage 48% at start. #126124, #195750, #247237, #248327 still open; no rejections.
+- Scanned utility ranks 1000-1400 and the 311 open leaves of their reduction trees
+  (findings/notes/scan-ranks-1000-1400). 165 leaves are untouched, all open cores or out of reach.
+- Sharpened the Grimm H1 step analysis: equivalent to "odd part of lcm(1..k-1) is not 2^c - 1".
+  Not taken (its tree needs a Baker/ABC open core). No problem taken, no leases, batch empty.

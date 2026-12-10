@@ -1,0 +1,330 @@
+## Arxiv.0912.2382.curling_number_conjecture.R1.H2.R1.H1 
+   ∀ L : List ℤ, L ≠ [] → (∀ n, (k (S L n) : ℤ) ∈ S L n) → (∀ n, 2 ≤ k (S L n)) → ∃ w : ℕ, ∀ n, k (S L n) = 3 → ∃ Y : List ℤ, Y ≠ [] ∧ 3 * Y.length ≤ w ∧ (List.replicate 3 Y).flatten <:+ S L n
+## Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H1.R1.H1.R1.H2 
+   ∀ b c : ℕ, let n := 3^b * 7^c let r := (3^((b + 420 * (c / 4)) % 500) * 7^(c % 4)) % 10000 let ds := [r % 10, r / 10 % 10, r / 100 % 10, r / 1000 % 10] let m := digitProduct (digitProduct n) 10000 ≤ n → 1000 ≤ m → ¬ (0 ∈ ds ∨ (5 ∈ ds ∧ ∃ d ∈ ds, 2 ∣ d)) → 2 ∣ m → ¬ 5 ∣ m → (digitProduct^[8]) m < 10
+## Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H1.R1.H2.R1.H1 
+   ∀ a b c : ℕ, 0 < a → let n := 2 ^ a * 3 ^ b * 7 ^ c let m := digitProduct n 0 ∉ Nat.digits 10 n → 5 ∉ Nat.digits 10 n → 9 ^ 13 < m → 14 < (Nat.digits 10 n).countP (fun d => d != 1) → (∀ j < 9, 0 ∉ Nat.digits 10 ((digitProduct^[j]) m)) → (∀ j < 8, 5 ∉ Nat.digits 10 ((digitProduct^[j]) m)) → (∃ j, (digitProduct^[j]) m = 0) → (digitProduct^[9]) m = 0
+## Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H1.R1.H2.R1.H2 
+   ∀ a b c : ℕ, 0 < a → let n := 2 ^ a * 3 ^ b * 7 ^ c let m := digitProduct n 0 ∉ Nat.digits 10 n → 5 ∉ Nat.digits 10 n → 9 ^ 13 < m → 14 < (Nat.digits 10 n).countP (fun d => d != 1) → (∀ j < 9, 0 ∉ Nat.digits 10 ((digitProduct^[j]) m)) → (∀ j < 8, 5 ∉ Nat.digits 10 ((digitProduct^[j]) m)) → (∀ j, (digitProduct^[j]) m ≠ 0) → (digitProduct^[9]) m < 10
+## Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H1.R1.H1 
+   ∃ M : GameInput × ℚ → (List Bool × List Bool) × List (List Bool), IsPolyTime M ∧ ∀ g lam, g.Valid → let c (e : EquilibriumOutput) (j : Fin g.numTargets) := e.1[j.val]?.getD 0 let p (e : EquilibriumOutput) (i : Fin g.numTypes) (j : Fin g.numTargets) := ((e.2[i.val]?.getD [])[j.val]?).getD 0 let u e (i : Fin g.numTypes) (j : Fin g.numTargets) := (1-c e j)*(g.attackerPayoff i j).1+c e j*(g.attackerPa
+## Brocard.brocard_conjecture.R2.H2.R1.H2 
+   ∀ m : ℕ, 40 ≤ m → ∃ r : ℕ, r.Prime ∧ m ^ 2 < r ∧ r < (m + 1) ^ 2
+## Bugeaud01.waldschmidt.R1.H1.R1.H2 
+   ∃ k N : ℕ, 1 ≤ k ∧ ∀ n : ℕ, N ≤ n → 1 < (n : ℝ) ^ k * distToNearestInt (Real.exp n)
+## Bugeaud08.problem_10_8.R1.H2.R1.H2 
+   ∀ (ξ : ℝ) (p : ℕ), 0 ≤ ξ → ξ < 1 → p.Prime → (∃ k : ℕ, 1 ≤ k ∧ ∀ q : ℕ, 1 ≤ q → 1 ≤ (k : ℝ) * ((q : ℝ) * distToNearestInt (q * ξ))) → ∀ m : ℕ, 1 ≤ m → ∃ q : ℕ, 1 ≤ q ∧ (m : ℝ) * ((q : ℝ) * ((padicNorm p q : ℚ) : ℝ) * distToNearestInt (q * ξ)) < 1
+## CarmichaelTotient.charmichaelTotient.R1.H4.R1.H1 
+   ∀ n : ℕ, 0 < n → 36 ∣ n → 49 ∣ n → 1849 ∣ n → ¬ 27 ∣ n → 169 ∣ n → 6241 ∣ n → 24649 ∣ n → CarmichaelTotientFor n
+## CarmichaelTotient.charmichaelTotient.R1.H4.R1.H2.R1.H2 
+   ∀ k : ℕ, 1 ≤ k → ∃ m : ℕ, m ≠ 56973301988652 * k ∧ m.totient = (56973301988652 * k).totient
+## CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.H2 
+   ∀ L : ℕ, 1 ≤ L → ∃ k : ℕ, 1 ≤ k ∧ ∀ i < L, (6 * k * 2 ^ i - 1).Prime
+## Emirp.infinitude_question.R1.H2.R1.H1 
+   ∃ K : ℕ, ∀ k ≥ K, let X := 10 ^ (k + 1) (((Finset.range X) ×ˢ (Finset.range X)).filter fun w : ℕ × ℕ => let m := w.1 * w.2 w.1.Prime ∧ w.2.Prime ∧ 23 ≤ w.1 ∧ w.1 < w.2 ∧ w.1.Coprime 30 ∧ w.2.Coprime 30 ∧ X < w.1 ^ 3 ∧ w.1 ^ 5 ≤ X ^ 2 ∧ w.2 ^ 3 < X ^ 2 ∧ 10 ^ k ≤ m ∧ m < X ∧ (Emirp.reverse10 m).Prime ∧ Emirp.reverse10 m < m).card ≤ X / (12 * (k + 1) ^ 2)
+## Emirp.infinitude_question.R1.H2.R1.H2 
+   ∃ K : ℕ, ∀ k ≥ K, let X := 10 ^ (k + 1) (((Finset.range X) ×ˢ (Finset.range X)).filter fun w : ℕ × ℕ => let m := w.1 * w.2 w.1.Prime ∧ w.2.Prime ∧ 23 ≤ w.1 ∧ w.1 < w.2 ∧ w.1.Coprime 30 ∧ w.2.Coprime 30 ∧ X ^ 2 < w.1 ^ 5 ∧ w.1 ^ 2 < X ∧ w.2 ^ 3 < X ^ 2 ∧ 10 ^ k ≤ m ∧ m < X ∧ (Emirp.reverse10 m).Prime ∧ Emirp.reverse10 m < m).card ≤ X / (10 * (k + 1) ^ 2)
+## EquationalTheories_677_255.Finite.Equation677_implies_Equation255.R2.H1 
+   ∀ (G : Type) [Magma G] [Finite G] (z : G) (e : G → G), Equation677 G → (∀ S : Set G, z ∈ S → (∀ a ∈ S, ∀ b ∈ S, a ◇ b ∈ S) → S = Set.univ) → (∀ a b, e (a ◇ b) = e a ◇ e b) → e z = ((z ◇ z) ◇ z) ◇ z → (∀ a, e (e a) = e a) → (¬ ∀ (a : G) {u v : G}, (∃ r : G, r ◇ u = v) → ∃ r : G, r ◇ (a ◇ u) = a ◇ v) → (∃ a b : G, a ≠ b ∧ a ◇ z = b ◇ z ∧ a ◇ (a ◇ z) ≠ b ◇ (a ◇ z)) → e z = z
+## Erdos1002.erdos_1002.R1.H1 
+   let f : ℝ → ℕ → ℝ := fun α n ↦ (1 / Real.log n) * ∑ k ∈ Icc (1 : ℕ) n, (1 / 2 - Int.fract (α * k)) let γ : ℝ≥0 := ⟨(2 * Real.pi)⁻¹, by positivity⟩ ∀ t : ℝ, Tendsto (fun n : ℕ ↦ charFun ((volume.restrict (Ioo (0 : ℝ) 1)).map (fun α ↦ f α n)) t) atTop (𝓝 (charFun (ProbabilityTheory.cauchyMeasure 0 γ) t))
+## Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H2.R1.H1 
+   ∀ n k : ℕ, 3 ≤ k → 4 * k < n → n < (2 * k - 1) * 4 - k + 1 → Erdos1020.f n 4 k ≤ max ((4 * k - 1).choose 4) (n.choose 4 - (n - k + 1).choose 4)
+## Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H2.R1.H2 
+   ∀ r : ℕ, 5 ≤ r → ∀ n k : ℕ, 3 ≤ k → r * k < n → n < (2 * k - 1) * r - k + 1 → Erdos1020.f n r k ≤ max ((r * k - 1).choose r) (n.choose r - (n - k + 1).choose r)
+## Erdos1049.erdos_1049.R1.H2.R1.H2 
+   ∀ a b : ℤ, 1 < b → b < a → a.natAbs.Coprime b.natAbs → ∀ d : ℤ, 0 < d → ∃ N : ℕ, d * (N + 1 : ℤ) * b ^ (N + 1) * a < (a - b) ^ 2 * ((-(d * scaledPartial a b N)) % a ^ N)
+## Erdos1055.erdos_1055.R1.H2 
+   ∀ r : ℕ+, ∀ p : ℕ, p.Prime ∧ Erdos1055.IsOfClass r p → ∃ q : ℕ, p < q ∧ q.Prime ∧ Erdos1055.IsOfClass r q
+## Erdos1056.erdos_1056.R1.H3.R1.H2.R1.H3.R1.H2 
+   ∀ k : ℕ, 16 ≤ k → ∃ (p : ℕ) (_ : p.Prime) (b : Fin (k + 1) → ℕ) (_ : StrictMono b), AllModProdEqualsOne p b
+## Erdos1057.erdos_1057.R1.H2.R1.H2 
+   ∀ K : ℕ, 3 ≤ K → ∃ M : ℕ, ∀ m : ℕ, M ≤ m → 2 ^ (m * (K - 1)) ≤ (((Finset.Iic (2 ^ m)).filter IsCarmichael).card) ^ K
+## Erdos1059.erdos_1059.R1.H2 
+   ∀ N : ℕ, ∃ p : ℕ, N ≤ p ∧ p.Prime ∧ ∀ k : ℕ, 1 ≤ k → k ! < p → ∃ a b : ℕ, 2 ≤ a ∧ 2 ≤ b ∧ a * b = p - k !
+## Erdos1062.erdos_1062.parts.ii.R1.H2 
+   ∃ l : ℝ, Tendsto (fun k : ℕ => (Erdos1062.f (k ^ 2) : ℝ) / ((k ^ 2 : ℕ) : ℝ)) atTop (𝓝 l) ∧ Irrational l
+## Erdos1072.erdos_1072.parts.i.R1.H2.R1.H1 
+   ∀ N : ℕ, ∃ p : ℕ, N ≤ p ∧ p.Prime ∧ ∀ k : ℕ, 1 ≤ k → 2 * k ≤ p - 1 → (k ! : ZMod p) ≠ -1 ∧ (2 * k < p - 1 → Even k → (k ! : ZMod p) ≠ 1)
+## Erdos1074.erdos_1074.parts.i.R2.H2 
+   ∀ M : ℕ, 0 < M → ∃ N : ℕ, 0 < N ∧ ∀ n ≥ N, (M : ℤ) * |((Erdos1074.EHSNumbers ∩ Set.Iio N).ncard : ℤ) * n - ((Erdos1074.EHSNumbers ∩ Set.Iio n).ncard : ℤ) * N| ≤ (N : ℤ) * n
+## Erdos1082.erdos_1082.parts.i.R2.H2 
+   ∀ (d : ℕ) (S : Finset ℝ), S.card ≤ d → (∀ t ∈ S, IsAlgebraic ℚ t) → ∀ D : Matrix (Fin (2*d+2)) (Fin (2*d+2)) ℝ, (∀ i, D i i = 0) → (∀ i j, D i j = D j i) → (∀ i j, i ≠ j → D i j ∈ S ∧ 0 < D i j) → (∀ i j k, i ≠ j → j ≠ k → i ≠ k → 0 < 4 * D i j * D i k - (D i j + D i k - D j k)^2) → 2 < (Matrix.of fun i j ↦ D 0 i + D 0 j - D i j).rank
+## Erdos1087.erdos_1087.R1.H2.R1.H2 
+   ∀ m : ℕ, 3 ≤ m → ∃ C N : ℕ, 1 ≤ C ∧ ∀ n : ℕ, N ≤ n → (f n) ^ m ≤ C * n ^ (3 * m + 1)
+## Erdos1093.erdos_1093.parts.i.R2.H2 
+   {k : ℕ | 3 ≤ k ∧ ∃ n i₀ : ℕ, 2 * k ≤ n ∧ 0 < i₀ ∧ i₀ + 1 < k ∧ (∀ p : ℕ, p.Prime → p ∣ (n - i₀) → p ≤ k) ∧ (∀ i : ℕ, i < k → i ≠ i₀ → ∃ p : ℕ, p.Prime ∧ k < p ∧ p ∣ (n - i)) ∧ (∀ p : ℕ, p.Prime → p ∣ Nat.choose n k → k < p)}.Infinite
+## Erdos1094.erdos_1094.R1.H1.R1.H1 
+   ∃ K : ℕ, ∀ n k : ℕ, 0 < k → 2 * k ≤ n → k * k ≤ n → (n.choose k).minFac > max (n / k) k → k ≤ K
+## Erdos1107.erdos_1107.R1.H1.R1.H2 
+   ∀ s : ℕ, 0 < s → Squarefree s → ¬ SumOfRPowerful 2 s → ∀ᶠ t : ℕ in atTop, SumOfRPowerful 2 (t ^ 2 * s)
+## Erdos1108.erdos_1108.parts.ii.R1.H2.R1.H1 
+   Set.Finite {b : ℕ | b.Powerful ∧ ∃ t, (∃ T : Finset ℕ, (∀ n ∈ T, 4 ≤ n) ∧ t = ∑ n ∈ T, n.factorial / 24) ∧ b = 1 + 3*t}
+## Erdos1108.erdos_1108.parts.ii.R1.H2.R1.H2 
+   Set.Finite {b : ℕ | b % 2 = 1 ∧ b.Powerful ∧ ∃ t, (∃ T : Finset ℕ, (∀ n ∈ T, 4 ≤ n) ∧ t = ∑ n ∈ T, n.factorial / 24) ∧ 2*b = 1 + 3*t}
+## Erdos1108.erdos_1108.parts.ii.R1.H3.R1.H1 
+   Set.Finite {a : ℕ | ∃ m k : ℕ, 4 ≤ m ∧ m < k ∧ (∀ p : ℕ, p.Prime → p ≤ m → m < 2*p → k < 2*p) ∧ a = m.factorial + k.factorial ∧ a.Powerful}
+## Erdos1108.erdos_1108.parts.ii.R1.H3.R1.H2 
+   Set.Finite {a : ℕ | ∃ (m k : ℕ) (T : Finset ℕ), 4 ≤ m ∧ m < k ∧ T.Nonempty ∧ (∀ n ∈ T, k < n) ∧ (∀ p : ℕ, p.Prime → p ≤ m → m < 2*p → k < 2*p) ∧ a = m.factorial + k.factorial + ∑ n ∈ T, n.factorial ∧ a.Powerful}
+## Erdos1108.erdos_1108.parts.i.R2.H1 
+   Set.Finite {a : ℕ | a ∈ Erdos1108.FactorialSums ∧ ∃ (m k : ℕ), 2 ≤ k ∧ m ^ k = a ∧ ∃ S : Finset ℕ, (∀ n ∈ S, 0 < n) ∧ 1 ∈ S ∧ a = ∑ n ∈ S, n.factorial}
+## Erdos1108.erdos_1108.parts.i.R2.H2 
+   Set.Finite {a : ℕ | a ∈ Erdos1108.FactorialSums ∧ ∃ (m k : ℕ), 2 ≤ k ∧ m ^ k = a ∧ ∃ S : Finset ℕ, (∀ n ∈ S, 0 < n) ∧ (∃ r ∈ S, (∀ i ∈ S, r ≤ i) ∧ ∃ s ∈ S, r < s ∧ s < 2 * r) ∧ a = ∑ n ∈ S, n.factorial}
+## Erdos1109.erdos_1109.R1.H2.R1.H2 
+   ∀ m : ℕ, 2 ≤ m → ∃ C N₀ : ℕ, 1 ≤ C ∧ ∀ N : ℕ, N₀ ≤ N → (f N) ^ m ≤ C * N
+## Erdos1113.erdos_1113.R1.H2.R1.H2 
+   ∀ B m : ℕ, m.Coprime sieveModulus → ∃ t : ℕ, ∀ p : ℕ, p.Prime → p ≤ B → ¬ (orderOf (16 : ZMod p)).Coprime sieveModulus → ¬ p ∣ seed * 16 ^ (m * t) + 1
+## Erdos1137.erdos_1137.R2.H2 
+   ∀ M : ℕ, ∃ N : ℕ, ∀ x ≥ N, M * (range x).sup (fun n ↦ (primeGap n) * (primeGap (n - 1))) ≤ ((range x).sup primeGap) ^ 2
+## Erdos1146.erdos_1146.R1.H2 
+   ∀ B : Set ℕ, (∃ p q : ℕ, 0 < p ∧ 0 < q ∧ ∀ n : ℕ, 1 ≤ n → p * n ≤ q * ((Finset.Ioc 0 n).filter fun x => x ∈ B).card) → (∃ m : ℕ, 1 ≤ m ∧ m ∉ B) → ∃ r s : ℕ, 0 < s ∧ (∃ N : ℕ, 1 ≤ N ∧ s * ((Finset.Ioc 0 N).filter fun x => x ∈ B).card < r * N) ∧ ∀ n : ℕ, 1 ≤ n → r * n ≤ s * ((Finset.Ioc 0 n).filter fun x => x ∈ B ∨ ∃ a b : ℕ, 2 ^ a * 3 ^ b ≤ x ∧ (x = 2 ^ a * 3 ^ b ∨ x - 2 ^ a * 3 ^ b ∈ B)).card
+## Erdos1154.erdos_1154.parts.ii.R1.H2.R1.H1 
+   ∀ a ∈ Ioo (0 : ℝ≥0∞) 1, ∃ D : Set ℝ, dimH D ≤ a ∧ ((⊥ : Subfield ℝ) : Set ℝ) ⊆ D ∧ ∀ F : Subfield ℝ, (F : Set ℝ).Countable → (F : Set ℝ) ⊆ D → ∀ E : Set ℝ, dimH E < a → ∃ x ∉ E, (Subfield.closure (insert x (F : Set ℝ)) : Set ℝ) ⊆ D
+## Erdos1159.erdos_1159.R1.H2 
+   ∃ C : ℕ, 1 < C ∧ ∀ (q : ℕ), 2 ≤ q → ∀ inc : Fin (q ^ 2 + q + 1) → Fin (q ^ 2 + q + 1) → Prop, (∀ l, (Finset.univ.filter fun p => inc p l).card = q + 1) → (∀ p, (Finset.univ.filter fun l => inc p l).card = q + 1) → (∀ p₁ p₂, p₁ ≠ p₂ → ∃! l, inc p₁ l ∧ inc p₂ l) → (∀ l₁ l₂, l₁ ≠ l₂ → ∃! p, inc p l₁ ∧ inc p l₂) → ∃ S : Finset (Fin (q ^ 2 + q + 1)), ∀ l, 1 ≤ (S.filter fun p => inc p l).card ∧ (S.filte
+## Erdos1160.erdos_1160.R2.H4.R1.H1 
+   ∀ a u m : ℕ, 1 ≤ a → 1 < u → Odd u → ¬ u.Prime → 3 ≤ m → 2^(m-1) < 2^a*u → 2^a*u < 2^m → Erdos1160.g (2^a*u) ≤ Erdos1160.g (2^m)
+## Erdos1160.erdos_1160.R2.H4.R1.H2 
+   ∀ a p m : ℕ, 2 ≤ a → p.Prime → Odd p → p ≤ 2^a → 3 ≤ m → 2^(m-1) < 2^a*p → 2^a*p < 2^m → Erdos1160.g (2^a*p) ≤ Erdos1160.g (2^m)
+## Erdos1204.erdos_1204.parts.i.R1.H1.R1.H2 
+   ∀ d : ℕ, ∀ᶠ k : ℕ in atTop, ∀ m t : ℕ, ((d + 1 : ℕ) : ℚ) * m < (d : ℚ) * k * (∑ i ∈ range k, (1 : ℚ) / (i + 1)) → ((Icc 0 m).filter (fun a => ∀ p : ℕ, p.Prime → p ≤ k → ¬ p ∣ t+a)).card < k
+## Erdos1206.erdos_1206.parts.ii.R1.H2.R1.H2 
+   ∃ f : ℕ → ℕ, StrictMono f ∧ (∀ i j k l : ℕ, i < k → k ≤ l → l < j → (f i) ^ 3 + (f j) ^ 3 ≠ (f k) ^ 3 + (f l) ^ 3) ∧ ∃ K K₀ : ℕ, 1 ≤ K ∧ ∀ k : ℕ, K₀ ≤ k → f k ≤ K * k
+## Erdos1206.erdos_1206.parts.i.R1.H2.R1.H2 
+   ∃ K : ℕ, 1 ≤ K ∧ ∀ m : ℕ, ∃ A : Finset ℕ, A ⊆ Finset.Icc 1 (2 ^ m) ∧ (∀ a ∈ A, ∀ b ∈ A, ∀ c ∈ A, ∀ d ∈ A, a < c → c ≤ d → d < b → a ^ 3 + b ^ 3 ≠ c ^ 3 + d ^ 3) ∧ 2 ^ m ≤ K * A.card
+## Erdos1209.erdos_1209.parts.iii.d.R1.H2 
+   ∃ n : ℕ, n % 4 ≠ 0 ∧ ∀ K : ℕ, ∃ k : ℕ, max K 1 ≤ k ∧ ∀ p : ℕ, p.Prime → 3 ≤ p → p ^ 2 ≤ n + 2 ^ (2 ^ k) → ¬ (p ^ 2 ∣ n + 2 ^ (2 ^ k))
+## Erdos124.erdos124.ne_zero.R1.H2 
+   ∀ k : ℕ, 1 ≤ k → ∀ D : Finset ℕ, 2 ≤ D.card → (∀ d ∈ D, 3 ≤ d) → (∏ d ∈ D, (d - 1)) ≤ (∑ d ∈ D, ∏ e ∈ D.erase d, (e - 1)) → D.gcd id = 1 → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ f : ℕ → Finset ℕ, ∑ d ∈ D, d ^ k * (∑ j ∈ f d, d ^ j) = n
+## Erdos141.erdos_141.R1.H2.R2.H1 
+   ∀ k a M : ℕ, 11 ≤ k → 0 < M → primorial k ∣ M → (∀ i < k, (a + i * primorial k).Coprime M) → ∃ t : ℕ, M < a + M * t ∧ ∀ i < k, (a + M * t + i * primorial k).Prime
+## Erdos153.erdos_153.R1.H2 
+   ∀ M : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ A : Finset ℕ, A.card = n → IsSidon (A : Set ℕ) → M * (n * (n + 1) / 2) ≤ ∑ i : Fin ((A + A).card - 1), (((A + A).orderIsoOfFin rfl ⟨i.1 + 1, by omega⟩ : ℕ) - ((A + A).orderIsoOfFin rfl ⟨i.1, by omega⟩ : ℕ)) ^ 2
+## Erdos162.erdos_162.R1.H2.R1.H1 
+   ∃ r : ℝ, 1 < r ∧ Tendsto (fun k : ℕ => (SimpleGraph.diagonalRamsey k : ℝ) ^ (1 / (k : ℝ))) atTop (𝓝 r)
+## Erdos168.erdos_168.parts.ii.R1.H2.R1.H1 
+   ∀ p q : ℕ, 0 < q → p.Coprime q → q % 2 = 0 → (p : ℝ) / (q : ℝ) ≠ Filter.atTop.limsup (fun k : ℕ => ((Erdos168.F (k ^ 2) : ℝ) / ((k ^ 2 : ℕ) : ℝ)))
+## Erdos168.erdos_168.parts.ii.R1.H2.R1.H2 
+   ∀ p q : ℕ, 0 < q → p.Coprime q → q % 2 = 1 → (p : ℝ) / (q : ℝ) ≠ Filter.atTop.limsup (fun k : ℕ => ((Erdos168.F (k ^ 2) : ℝ) / ((k ^ 2 : ℕ) : ℝ)))
+## Erdos17.erdos_17.R1.H1.R1.H2.R1.H4 
+   ∀ i : ℕ, 12000 < i → ∃ r : ℕ, r.Prime ∧ (2 * i + r).Prime
+## Erdos17.erdos_17.R1.H2.R1.H1 
+   ∃ N : ℕ, ∀ n ≥ N, Even n → (∃ r : ℕ, r.Prime ∧ (n+r).Prime) → ∃ r : ℕ, r.Prime ∧ (n+r).Prime ∧ r ≤ n.sqrt
+## Erdos17.erdos_17.R1.H2.R1.H2 
+   ∀ B : ℕ, ∃ p ≥ B, p.Prime ∧ ∀ t : ℕ, 9 ≤ t → Odd t → ¬t.Prime → t < (p-t).sqrt → ∃ r ≤ t, r.Prime ∧ (p-(t-r)).Prime
+## Erdos197.erdos_197.R1.H2.R1.H2.R1.H1 
+   ∃ b : ℕ → ℕ, ∀ F : Finset ℕ, ∃ c : ℕ → Bool, ∃ r : (x : ℕ) → Fin (b x + 1), c 0 = false ∧ (∀ x ∈ F, ∀ y ∈ F, (r x : ℕ) = (r y : ℕ) → x = y) ∧ ∀ x d : ℕ, 1 ≤ d → x ∈ F → x+d ∈ F → x+2*d ∈ F → c x = c (x+d) → c (x+d) = c (x+2*d) → ¬ ((r x : ℕ) < r (x+d) ∧ (r (x+d) : ℕ) < r (x+2*d)) ∧ ¬ ((r (x+2*d) : ℕ) < r (x+d) ∧ (r (x+d) : ℕ) < r x)
+## Erdos200.erdos_200.R1.H2.R1.H2 
+   ∀ K : ℕ, 1 ≤ K → ∃ L : ℕ, 2 ≤ L ∧ ∀ a b k : ℕ, L ≤ k → k ≤ a → 0 < b → a.Coprime (primorial (k - 1)) → a + (k - 1) * (primorial (k - 1) * b) < 2 ^ (K * k) → ∃ i < k, ∃ p : ℕ, p.Prime ∧ k ≤ p ∧ p ∣ a + i * (primorial (k - 1) * b) ∧ p * p ≤ a + i * (primorial (k - 1) * b)
+## Erdos208.erdos_208.parts.ii.R1.H2 
+   ∀ k : ℕ, 1 ≤ k → ∃ N : ℕ, ∀ x : ℕ, N ≤ x → ∃ y : ℕ, x < y ∧ Squarefree y ∧ ((y - x : ℕ) : ℝ) ≤ (1 + 1 / (k : ℝ)) * (π ^ 2 / 6) * log (x : ℝ) / log (log (x : ℝ))
+## Erdos208.erdos_208.parts.i.R1.H2.R2.H2 
+   ∀ k : ℕ, 5 ≤ k → ∃ N : ℕ, ∀ x : ℕ, N ≤ x → ∃ y : ℕ, x < y ∧ Squarefree y ∧ (y - x) ^ k ≤ x
+## Erdos213.erdos_213.R1.H2.R1.H2 
+   ∀ n : ℕ, 8 ≤ n → Erdos213.Erdos213For n
+## Erdos234.erdos_234.R1.H2.R1.H1 
+   ∀ q : ℚ, 0 ≤ q → ∀ k : ℕ, 1 ≤ k → ∃ N0 : ℕ, ∀ M : ℕ, N0 ≤ M → ∀ N : ℕ, N0 ≤ N → |(((Finset.range M).filter (fun n : ℕ => (primeGap n : ℝ) / log (n : ℝ) < (q : ℝ))).card : ℝ) / (M : ℝ) - (((Finset.range N).filter (fun n : ℕ => (primeGap n : ℝ) / log (n : ℝ) < (q : ℝ))).card : ℝ) / (N : ℝ)| ≤ 1 / (k : ℝ)
+## Erdos234.erdos_234.R1.H2.R1.H2 
+   ∀ c : ℝ≥0, ∀ k : ℕ, 1 ≤ k → ∃ m : ℕ, 1 ≤ m ∧ ∃ N0 : ℕ, ∀ N : ℕ, N0 ≤ N → (((Finset.range N).filter (fun n : ℕ => (primeGap n : ℝ) / log (n : ℝ) < (c : ℝ) + 1 / (m : ℝ))).card : ℝ) / (N : ℝ) - (((Finset.range N).filter (fun n : ℕ => (primeGap n : ℝ) / log (n : ℝ) < max 0 ((c : ℝ) - 1 / (m : ℝ)))).card : ℝ) / (N : ℝ) ≤ 1 / (k : ℝ)
+## Erdos238.erdos_238.R2.H2 
+   ∀ a b : ℕ, ∃ N : ℕ, ∀ X ≥ N, ∃ k : ℕ, a * Nat.log 2 X < k ∧ ∃ f : Fin k → ℕ, ∃ m, (∀ i, f i ≤ X ∧ f i = (m + i.1).nth Nat.Prime) ∧ ∀ i : Fin (k - 1), b < primeGap (m + i.1)
+## Erdos23.erdos_23.R2.H1.R1.H2 
+   ∀ (n : ℕ) (V : Type) [Fintype V], Fintype.card V = 5 * n → ∀ (K : SimpleGraph V), K.CliqueFree 3 → (∀ L : SimpleGraph V, K ≤ L → L.CliqueFree 3 → L = K) → 3 * n ^ 2 + 3 ≤ K.edgeFinset.card → K.edgeFinset.card < 5 * n ^ 2 → (∀ S : Finset V, (∀ x ∈ S, ∀ y ∈ S, ¬ K.Adj x y) → n ^ 2 + ∑ u ∈ S, K.degree u < K.edgeFinset.card) → (∃ v : V, K.degree v ≤ 2 * n) → ∃ S : Finset V, (K.edgeFinset.filter (fun e
+## Erdos243.erdos_243.R1.H2.R1.H1.R1.H1.R1.H1 
+   ∀ (a c b : ℕ → ℕ), (∀ n, 3 ≤ a n ∧ 0 < b n ∧ b n < c n) → (∀ k : ℕ, ∃ N, ∀ n ≥ N, k * b n < c n) → (∀ n, let m := c n + b n let x := a n * a n * b n let q := x / m 0 < q ∧ a (n + 1) = a n * a n - a n + 1 - q ∧ c (n + 1) = m ∧ b (n + 1) = x % m ∧ Nat.gcd (c n) (b n) = 1) → False
+## Erdos243.erdos_243.R1.H2.R1.H1.R1.H1.R1.H2 
+   ∀ (a c b : ℕ → ℕ), (∀ n, 3 ≤ a n ∧ 0 < b n ∧ b n < c n) → (∀ k : ℕ, ∃ N, ∀ n ≥ N, k * b n < c n) → (∀ n, let m := c n + b n let x := a n * a n * b n let q := x / m let r := x % m let g := Nat.gcd m r 0 < q ∧ a (n + 1) = a n * a n - a n + 1 - q ∧ m = g * c (n + 1) ∧ r = g * b (n + 1) ∧ Nat.gcd (c n) (b n) = 1) → (∀ N, ∃ n ≥ N, c (n + 1) < c n) → (∀ L N, ∃ n ≥ N, ∀ i, n ≤ i → i < n + L → c i ≤ c (i 
+## Erdos249.erdos_249.R1.H2.R1.H2 
+   ∀ p q : ℕ, 3 ≤ q → Nat.Coprime p q → q < p → 2 * p < 3 * q → ∃ M : ℕ, p * 2 ^ M ≤ q * (∑ n ∈ Finset.range (M + 1), φ n * 2 ^ (M - n)) ∨ q * (∑ n ∈ Finset.range (M + 1), φ n * 2 ^ (M - n)) + q * (M + 2) < p * 2 ^ M
+## Erdos25.erdos_25.R1.H2 
+   ∀ (seq_n r : ℕ → ℕ), (∀ i, 0 < seq_n i) → StrictMono seq_n → (∀ i, r i < seq_n i) → ∀ K : ℕ, 1 ≤ K → ∃ N : ℕ, ∀ m n : ℕ, N ≤ m → N ≤ n → |(∑ k ∈ (Finset.Iic m).filter (fun x => ∀ i, x < seq_n i ∨ x % seq_n i ≠ r i), (k : ℝ)⁻¹ / Real.log m) - (∑ k ∈ (Finset.Iic n).filter (fun x => ∀ i, x < seq_n i ∨ x % seq_n i ≠ r i), (k : ℝ)⁻¹ / Real.log n)| ≤ 1 / (K : ℝ)
+## Erdos261.erdos_261.parts.ii.R1.H1.R1.H1 
+   ∀ n : ℕ, 0 < n → Even n → ¬ (∃ q : ℕ, 0 < q ∧ 2 ^ q * 4 = n + 1 + q + 2) → ¬ (∃ q e : ℕ, 0 < q ∧ 0 < e ∧ let v := n + 1 + q let b := v + e + 1 let s : ℕ := 2 ^ (e + 1) s ≤ b + 2 ∧ (2 ^ q * 4) * s = b + 2 + s * v) → let step := fun p : ℕ × ℕ => (p.1 + 1, if p.1 + 1 < p.2 then 2 * (p.2 - p.1) else 2 * p.2) ∃ j : ℕ, (step^[2 * j + 1] (n + 1, 2 * n)).2 = n + 1 + (2 * j + 1)
+## Erdos261.erdos_261.parts.ii.R1.H1.R1.H2.R1.H1 
+   ∀ n : ℕ, 21 ≤ n → n%4 = 1 → ¬ (∃ q : ℕ, 0 < q ∧ 2^q*4 = n+1+q+2) → ¬ (∃ q e : ℕ, 0 < q ∧ 0 < e ∧ let v := n+1+q let b := v+e+1 let s : ℕ := 2^(e+1) s ≤ b+2 ∧ (2^q*4)*s = b+2+s*v) → ¬ (∃ q : ℕ, 64*(2^q*4) = 73*(n+1+q)+32) → let step := fun p : ℕ × ℕ => (p.1+1, if p.1+1 < p.2 then 2*(p.2-p.1) else 2*p.2) ∃ j : ℕ, (step^[2*j+2] (n+1,2*n)).2 = n+1+(2*j+2)
+## Erdos261.erdos_261.parts.ii.R1.H1.R1.H2.R1.H2 
+   ∀ n : ℕ, 21 ≤ n → n%4 = 3 → ¬ (∃ q : ℕ, 0 < q ∧ 2^q*4 = n+1+q+2) → ¬ (∃ q e : ℕ, 0 < q ∧ 0 < e ∧ let v := n+1+q let b := v+e+1 let s : ℕ := 2^(e+1) s ≤ b+2 ∧ (2^q*4)*s = b+2+s*v) → ¬ (∃ q : ℕ, 64*(2^q*4) = 73*(n+1+q)+32) → let step := fun p : ℕ × ℕ => (p.1+1, if p.1+1 < p.2 then 2*(p.2-p.1) else 2*p.2) ∃ j : ℕ, (step^[2*j+2] (n+1,2*n)).2 = n+1+(2*j+2)
+## Erdos263.erdos_263.parts.i.R2.H1 
+   ∀ b : ℕ → ℕ, (∀ n : ℕ, 0 < b n) → ¬ (∃ C : ℕ, 1 ≤ C ∧ ∀ M : ℕ, (∏ n ∈ Finset.range M, b n) ≤ C * (∏ n ∈ Finset.range M, 2 ^ 2 ^ n)) → Tendsto (fun n : ℕ => ((2 : ℕ) ^ 2 ^ n : ℝ) / (b n : ℝ)) atTop (𝓝 1) → Irrational (∑' n : ℕ, (1 : ℝ) / (b n : ℝ))
+## Erdos273.erdos_273.R1.H2.R1.H2 
+   let C (s : Finset ℕ) := (∀ d ∈ s, 2 ≤ d ∧ (2*d+1).Prime) ∧ ∃ a : ℕ → ℕ, ∀ n : ℕ, ∃ d ∈ s, n ≡ a d [MOD d] ∀ s t : Finset ℕ, C s → C t → 0 < (s ∩ t).card → (s ∩ t).card ≤ 8 → ∃ u v : Finset ℕ, C u ∧ C v ∧ (u ∩ v).card < (s ∩ t).card
+## Erdos274.herzog_schonheim.R1.H2.R1.H1 
+   ∀ (G : Type) [Group G] [Fintype G], ¬ Group.IsSolvable G → ∀ {k : ℕ}, 5 ≤ k → k ≤ 18 → ∀ (P : Erdos274.Group.ExactCovering G (Fin k)), (⨅ i : Fin k, (P.parts i).normalCore) = ⊥ → (∀ i, 3 ≤ (P.parts i).index) → (∑ i, ((P.parts i).index : ℚ)⁻¹ = 1) → let n := fun i => (P.parts i).index (∀ a b, n a = 3 → n b = 63 → (∀ i, 7 ∣ n i → n i = 63 ∨ n i = 84) → (∃ i, n i = 84) ∧ (37/42 : ℚ) ≤ ∑ i, (if 36 ∣ n
+## Erdos274.herzog_schonheim.R1.H2.R1.H2 
+   ∀ (G : Type) [Group G] [Fintype G], ¬ Group.IsSolvable G → ∀ {k : ℕ}, 19 ≤ k → ∀ (P : Erdos274.Group.ExactCovering G (Fin k)), (⨅ i : Fin k, (P.parts i).normalCore) = ⊥ → (∀ i, 3 ≤ (P.parts i).index) → (∑ i, ((P.parts i).index : ℚ)⁻¹ = 1) → let n := fun i => (P.parts i).index (∀ a b, n a = 3 → n b = 63 → (∀ i, 7 ∣ n i → n i = 63 ∨ n i = 84) → (∃ i, n i = 84) ∧ (37/42 : ℚ) ≤ ∑ i, (if 36 ∣ n i then 
+## Erdos287.erdos_287.R2.H1.R1.H1 
+   ∃ N₁ : ℕ, ∀ N : ℕ, N₁ ≤ N → N % 2 = 0 → ∃ q : ℕ, q.Prime ∧ (2 * q - 1).Prime ∧ q % 6 = 1 ∧ N ≤ 2 * q - 1 ∧ 2 * q - 1 ≤ 2 * N
+## Erdos287.erdos_287.R2.H1.R1.H2 
+   ∃ N₂ : ℕ, ∀ N : ℕ, N₂ ≤ N → N % 2 = 1 → ∃ q : ℕ, q.Prime ∧ (2 * q - 1).Prime ∧ q % 6 = 1 ∧ N ≤ 2 * q - 1 ∧ 2 * q - 1 ≤ 2 * N
+## Erdos287.erdos_287.R2.H3 
+   ∀ k₀ : ℕ, (∀ (k : ℕ) (hk₀ : k₀ ≤ k) (hk : 2 ≤ k) (s : Fin k → ℕ), StrictMono s → 1 < s ⟨0, by omega⟩ → ∑ i : Fin k, 1 / (s i : ℝ) = 1 → 3 ≤ max_gap k s) → ∀ (k : ℕ) (hk₀ : k < k₀) (hk : 2 ≤ k) (s : Fin k → ℕ), StrictMono s → 1 < s ⟨0, by omega⟩ → ∑ i : Fin k, 1 / (s i : ℝ) = 1 → 3 ≤ max_gap k s
+## Erdos288.erdos_288.R1.H2 
+   ∃ B : ℕ, ∀ a₁ b₁ a₂ b₂ : ℕ, 1 ≤ a₁ → a₁ ≤ b₁ → 1 ≤ a₂ → a₂ ≤ b₂ → a₁ ≤ a₂ → let P := (∏ m ∈ Finset.Icc a₁ b₁, m) * (∏ m ∈ Finset.Icc a₂ b₂, m) P ∣ (∑ m ∈ Finset.Icc a₁ b₁, P / m) + (∑ m ∈ Finset.Icc a₂ b₂, P / m) → b₁ ≤ B ∧ b₂ ≤ B
+## Erdos291.erdos_291.parts.i.R1.H2 
+   ∀ N : ℕ, ∃ n : ℕ, N ≤ n ∧ 1 ≤ n ∧ ∀ p : ℕ, p.Prime → p ≤ n → let d := n / p ^ Nat.log p n ¬ (p ∣ ∑ j ∈ Finset.Icc 1 d, d.factorial / j)
+## Erdos295.erdos_295.R1.H2.R1.H2.R1.H2 
+   ∀ A : ℕ, ∀ᶠ N : ℕ in atTop, ∀ (m : ℕ) (a : Fin m → ℕ), N ≤ m + 1 → StrictMono a → (∀ i, N ≤ a i) → (N : ℚ) * ((∑ i : Fin (m+2), 1 / ((N+i.val : ℕ) : ℚ)) - 1) ≤ A → N * (Finset.univ.filter fun i => N+m-1 < a i).card ^ 2 ≤ A * ((N+m-1) * ((N+m-1) + (Finset.univ.filter fun i => N+m-1 < a i).card)) → ∀ q z : ℕ, N ≤ q → (∀ i, a i < q) → q < z → 1 - ∑ i, 1 / (a i : ℚ) = 1 / (q : ℚ) + 1 / (z : ℚ) → False
+## Erdos324.erdos_324.R1.H2 
+   ∃ (d : ℕ) (c : Fin d → ℤ), ∀ a₁ b₁ a₂ b₂ : ℕ, a₁ < b₁ → a₂ < b₂ → a₁ ≤ a₂ → (∑ i : Fin d, c i * (a₁ : ℤ) ^ (i.1 + 1)) + (∑ i : Fin d, c i * (b₁ : ℤ) ^ (i.1 + 1)) = (∑ i : Fin d, c i * (a₂ : ℤ) ^ (i.1 + 1)) + (∑ i : Fin d, c i * (b₂ : ℤ) ^ (i.1 + 1)) → a₁ = a₂ ∧ b₁ = b₂
+## Erdos386.erdos_386.R1.H2 
+   ∀ N : ℕ, ∃ n : ℕ, N ≤ n ∧ ∃ k : ℕ, 2 ≤ k ∧ 2 * k ≤ n ∧ ∃ p q : ℕ, p < q ∧ Squarefree (n.choose k) ∧ (n.choose k).primeFactors = (Finset.Ico p q).image (Nat.nth Nat.Prime)
+## Erdos567.erdos_567.parts.iii.R1.H2.R1.H2 
+   ∃ B : ℕ, 1 ≤ B ∧ ∀ (n : ℕ) (H : SimpleGraph (Fin n)), (∀ v, ∃ w, H.Adj v w) → ∀ (N : ℕ) (C : SimpleGraph (Fin N)), 0 < N → B * (Finset.univ.filter (fun p : Fin n × Fin n => p.1 < p.2 ∧ H.Adj p.1 p.2)).card ≤ N → (¬ ∃ v : Fin 5 → Fin N, Function.Injective v ∧ C.Adj (v 0) (v 1) ∧ C.Adj (v 1) (v 2) ∧ C.Adj (v 2) (v 3) ∧ C.Adj (v 3) (v 4) ∧ C.Adj (v 4) (v 0) ∧ C.Adj (v 0) (v 2) ∧ C.Adj (v 1) (v 3)) → 
+## Erdos617.erdos_617.R3.H2 
+   ∀ (r : ℕ), 3 ≤ r → ∀ {V : Type} [DecidableEq V] (A : Finset V), A.card = r ^ 2 → ∀ (c : Sym2 V → Fin r) (h : Fin r) (B : Fin r → Finset V), let free := fun (k : Fin r) (S : Finset V) => ∀ u ∈ S, ∀ v ∈ S, u ≠ v → c s(u, v) ≠ k let test := fun k (S : Finset V) => S ⊆ A ∧ S.card = r ∧ free k S (∀ S ⊆ A, S.card = r + 1 → ∀ k, ¬ free k S) → B h = ∅ → (∀ i, B i ⊆ A) → (∀ i j, i ≠ j → Disjoint (B i) (B j
+## Erdos68.erdos_68.R1.H1.R1.H2 
+   ∀ N : ℕ, ∃ n ≥ N, ¬ ((n + 1 : ℕ) : ℤ) ∣ (⌊scaledPartial n⌋ + 1)
+## Erdos91.erdos_91.R1.H2 
+   ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ A B : Finset ℝ², A.card = n ∧ B.card = n ∧ (0 : ℝ²) ∈ A ∧ (0 : ℝ²) ∈ B ∧ (∀ C : Finset ℝ², C.card = n → distinctDistances A ≤ distinctDistances C) ∧ (∀ C : Finset ℝ², C.card = n → distinctDistances B ≤ distinctDistances C) ∧ ¬ ∃ f : ℝ² ≃ᵈ ℝ², (f '' (A : Set ℝ²)) = (B : Set ℝ²)
+## ErdosMoser.erdos_moser_conjecture.R1.H2.R1.H1.R1.H1 
+   ∀ k m : ℕ, Even k → 2 ≤ k → 4 ≤ m → k + 2 ≤ m → m ≤ 2 * k + 1 → m % 8 = 3 → m % 9 = 7 → Squarefree (m - 1) → Squarefree ((m + 1) / 4) → Squarefree (2 * m - 1) → Squarefree (2 * m + 1) → (∀ p : ℕ, p.Prime → p ∣ m - 1 → (p - 1) ∣ k ∧ p ∣ (m - 1) / p + 1) → (∀ p : ℕ, p.Prime → p ≠ 2 → p ∣ m + 1 → (p - 1) ∣ k ∧ p ∣ (m + 1) / p + 2) → (∀ p : ℕ, p.Prime → p ∣ 2 * m - 1 → (p - 1) ∣ k ∧ p ∣ (2 * m - 1) / 
+## ErdosMoser.erdos_moser_conjecture.R1.H2.R1.H2.R1.H1 
+   ∀ k m : ℕ, Even k → 2 ≤ k → 4 ≤ m → k + 2 ≤ m → m ≤ 2 * k + 1 → m % 8 = 3 → m % 9 = 2 → Squarefree (m - 1) → Squarefree ((m + 1) / 4) → Squarefree (2 * m - 1) → Squarefree (2 * m + 1) → (∀ p : ℕ, p.Prime → p ∣ m - 1 → (p - 1) ∣ k ∧ p ∣ (m - 1) / p + 1) → (∀ p : ℕ, p.Prime → p ≠ 2 → p ∣ m + 1 → (p - 1) ∣ k ∧ p ∣ (m + 1) / p + 2) → (∀ p : ℕ, p.Prime → p ∣ 2 * m - 1 → (p - 1) ∣ k ∧ p ∣ (2 * m - 1) / 
+## Green68.green_68.R1.H2.R1.H1 
+   ∀ ε : ℝ, 0 < ε → ε < 1 → ∃ p₀ : ℕ, ∀ (p : ℕ) [Fact p.Prime], p₀ ≤ p → ∀ A : Finset (Fin 2 → ZMod p), MeetsLinesInAtMost 2 A → ε * p < (A.card : ℝ) ∧ (A.card : ℝ) ≤ (1 : ℝ) / 2 * p → ∃ F : MvPolynomial (Fin 2) (ZMod p), F ≠ 0 ∧ F.totalDegree ≤ 3 ∧ (numOffCurve F A : ℝ) ≤ ε * p
+## Green68.green_68.R1.H2.R1.H2 
+   ∀ ε : ℝ, 0 < ε → ε < 1 → ∃ p₀ : ℕ, ∀ (p : ℕ) [Fact p.Prime], p₀ ≤ p → ∀ A : Finset (Fin 2 → ZMod p), MeetsLinesInAtMost 2 A → (1 : ℝ) / 2 * p < (A.card : ℝ) ∧ (A.card : ℝ) ≤ (44 : ℝ) / 45 * p + 8 / 9 → ∃ F : MvPolynomial (Fin 2) (ZMod p), F ≠ 0 ∧ F.totalDegree ≤ 3 ∧ (numOffCurve F A : ℝ) ≤ ε * p
+## Homogeneous.homogeneousSpace_exists_inj_tendsto.R1.H2.R1.H1 
+   ∀ (X : Type) [TopologicalSpace X] [T2Space X] [CompactSpace X] [Homogeneous.HomogeneousSpace X] [Homogeneous.CountablyMonolithicSpace X], ¬ Finite X → ∃ x : X, (nhds x).IsCountablyGenerated
+## Homogeneous.homogeneousSpace_exists_inj_tendsto.R1.H2.R1.H2 
+   ∀ (X : Type) [TopologicalSpace X] [T2Space X] [CompactSpace X] [Homogeneous.HomogeneousSpace X], ¬ Finite X → ¬ Homogeneous.CountablyMonolithicSpace X → ∃ s : ℕ → X, s.Injective ∧ ∃ a : X, Tendsto s atTop (nhds a)
+## IrvingLeather.irving_leather_growth_rate.R1.H3.R1.H1 
+   ∀ (n : ℕ), 0 < n → ∀ p : Profile n, (∀ m w, p.manRank m w = (p.womanRank w m).rev) → (numStableMatchings p : ℝ) ^ (1/(n : ℝ)) ≤ ⨆ j : ℕ, (irvingLeatherCount j : ℝ) ^ (1/(2 : ℝ)^j)
+## IrvingLeather.irving_leather_growth_rate.R1.H3.R1.H2 
+   ∀ (d : ℕ) (ε : ℝ), 0 < ε → ∃ N₀ : ℕ, ∀ (N : ℕ), N₀ ≤ N → 0 < N → ∀ p : Profile N, (∀ m w, ∃ a : Matching N, IsStable p a ∧ a m = w) → (∀ m w, d ≤ (p.manRank m w).val → p.manRank m w = (p.womanRank w m).rev) → ∃ (l : ℕ) (q : Profile l), 0 < l ∧ (∀ m w, q.manRank m w = (q.womanRank w m).rev) ∧ (numStableMatchings p : ℝ) ^ (1/(N : ℝ)) ≤ (numStableMatchings q : ℝ) ^ (1/(l : ℝ)) + ε
+## Kourovka.20.51.kourovka_20_51.R2.H1.R1.H1 
+   ∀ t : ℕ, t.Prime → 3 < t → ∃ d : ℕ, 1 < d ∧ Odd d ∧ d < t ∧ ∀ r : ℕ, r.Prime → r ∣ d * (t - d) + 1 → d ∣ r - 1
+## Kourovka.8.8.kourovka_8_8b.R1.H1 
+   ∀ r : ℕ, ∃ (d : ℕ) (G : Type) (_ : Group G) (e : Fin d → G) (a : FreeGroup (Fin d)), Function.Surjective (FreeGroup.lift e) ∧ (∃ x y : G, x * y ≠ y * x) ∧ ∀ w : List (Fin d × Bool), w.length ≤ r → ∃ n : ℤ, IsConj (FreeGroup.lift e (FreeGroup.mk w)) ((FreeGroup.lift e a) ^ n)
+## Kourovka.8.8.kourovka_8_8b.R1.H3 
+   let Code := Σ d : ℕ, FreeGroup (Fin d) × Finset (FreeGroup (Fin d)) let passes (c : Code) (r : ℕ) : Prop := let N := Subgroup.normalClosure (c.2.2 : Set (FreeGroup (Fin c.1))) let q := QuotientGroup.mk' N (∃ x y : FreeGroup (Fin c.1) ⧸ N, x * y ≠ y * x) ∧ ∀ w : List (Fin c.1 × Bool), w.length ≤ r → ∃ n : ℤ, IsConj (q (FreeGroup.mk w)) (q c.2.1 ^ n) ∃ pool : Finset Code, ∀ r c, passes c r → ∃ k ∈ p
+## LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1 
+   ∀ (μ : YoungDiagram), (1, 1) ∈ μ → μ.rowLen 1 = μ.rowLen 0 → (¬ ∃ a b : ℕ, ∀ c : ℕ × ℕ, c ∈ μ ↔ c.1 < a ∧ c.2 < b) → μ.toSimpleGraph.CDSColorable
+## LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2 
+   ∀ (μ : YoungDiagram), (1, 1) ∈ μ → μ.rowLen 1 < μ.rowLen 0 → (¬ ∃ a b : ℕ, ∀ c : ℕ × ℕ, c ∈ μ ↔ c.1 < a ∧ c.2 < b) → μ.toSimpleGraph.CDSColorable
+## NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.H2 
+   ∀ Ω : Set (Fin 2 → ℝ), MeasurableSet Ω → 0 < volume Ω → volume Ω ≠ ⊤ → tilesByTranslation Ω → isSpectral Ω
+## OeisA185150.conjecture.R1.H2.R1.H2 
+   ∀ n : ℕ, 10 ^ 9 < n → -((n / n.log2 : ℕ) : ℤ) ≤ ∑ p ∈ intervalPrimes n, jacobiSym (n : ℤ) p
+## OpenQuantumProblem23.hasSICPOVM_56.R1.H1 
+   let e := fun (t : ZMod 56) => ZMod.stdAddChar t let q := fun (i j : ZMod 56) => e (i^2 - i*j + j^2) let u : ℝ := (55 + Real.sqrt 3021) / 2 ∃ (F : ZMod 56 → ZMod 56 → ℂ) (τ : ℂ →+* ℂ), F 0 0 = ((Real.sqrt u : ℂ) ^ 3) ∧ (∀ i j, (i, j) ≠ (0, 0) → F i j * F (-i) (-j) = (q i j)⁻¹) ∧ (∀ r s, (56 : ℂ)⁻¹ * ∑ i, ∑ j, F i j * F (r-i) (s-j) * q i j * e (-i*r+j*(r-s)) = (Real.sqrt 53 : ℂ) * F r s + if (r,s) =
+## OpenQuantumProblem23.hasSICPOVM_59.R1.H1 
+   let ε : ℝ := (58 + Real.sqrt 3360) / 2 let γ (t : ℂ) := (194996*t - 3363) / (3363*t - 58) let e (z : ℂ) := Complex.exp (2*Real.pi*Complex.I*z) let p (x q : ℂ) := ∏' n : ℕ, (1-x*q^n) let μ := ModularForm.eta (γ Complex.I) / (ModularForm.eta Complex.I * (3363*Complex.I-58)^(1/2 : ℂ)) let F (v : ZMod 59 × ZMod 59) : ℂ := if v = 0 then (Real.sqrt ε : ℂ)^3 else let i : ℂ := v.1.val let j : ℂ := v.2.val
+## OpenQuantumProblem23.hasSICPOVM_59.R1.H2 
+   let ε : ℝ := (58 + Real.sqrt 3360) / 2 let γ (t : ℂ) := (194996*t - 3363) / (3363*t - 58) let e (z : ℂ) := Complex.exp (2*Real.pi*Complex.I*z) let p (x q : ℂ) := ∏' n : ℕ, (1-x*q^n) let μ := ModularForm.eta (γ Complex.I) / (ModularForm.eta Complex.I * (3363*Complex.I-58)^(1/2 : ℂ)) let F (v : ZMod 59 × ZMod 59) : ℂ := if v = 0 then (Real.sqrt ε : ℂ)^3 else let i : ℂ := v.1.val let j : ℂ := v.2.val
+## OpenQuantumProblem23.hasSICPOVM_68.R1.H1.R1.H1 
+   let ex := fun (N : ℕ) (n : ℤ) => Complex.exp (2 * Real.pi * Complex.I * (n : ℂ) / (N : ℂ)) let g := fun (x : ZMod 68 × ZMod 4420) => ex 68 ((x.1.val : ℤ) ^ 2 + (x.1.val : ℤ) * (x.2.val : ℤ)) * ex 8840 (4486 * (x.2.val : ℤ) ^ 2) let ε := fun (x : ZMod 68 × ZMod 4420) => ((((x.1.val : ℤ) + (x.2.val : ℤ) : ℤ) : ZMod 68), (((65 * (x.1.val : ℤ) + 66 * (x.2.val : ℤ)) : ℤ) : ZMod 4420)) let ι := fun (i j
+## OpenQuantumProblem23.hasSICPOVM_69.R1.H1 
+   let ε : ℝ := (68 + Real.sqrt 4620) / 2 let γ (t : ℂ) := (314296*t - 4623) / (4623*t - 68) let e (z : ℂ) := Complex.exp (2*Real.pi*Complex.I*z) let p (x q : ℂ) := ∏' n : ℕ, (1-x*q^n) let μ := ModularForm.eta (γ Complex.I) / (ModularForm.eta Complex.I * (4623*Complex.I-68)^(1/2 : ℂ)) let F (r s : ZMod 69) : ℂ := if (r,s) = (0,0) then (Real.sqrt ε : ℂ)^3 else let i : ℂ := r.val let j : ℂ := s.val let
+## OpenQuantumProblem23.hasSICPOVM_69.R1.H2 
+   let ε : ℝ := (68 + Real.sqrt 4620) / 2 let γ (t : ℂ) := (314296*t - 4623) / (4623*t - 68) let e (z : ℂ) := Complex.exp (2*Real.pi*Complex.I*z) let p (x q : ℂ) := ∏' n : ℕ, (1-x*q^n) let μ := ModularForm.eta (γ Complex.I) / (ModularForm.eta Complex.I * (4623*Complex.I-68)^(1/2 : ℂ)) let F (r s : ZMod 69) : ℂ := if (r,s) = (0,0) then (Real.sqrt ε : ℂ)^3 else let i : ℂ := r.val let j : ℂ := s.val let
+## OpenQuantumProblem23.hasSICPOVM_71.R1.H1 
+   let e := fun (t : ZMod 71) => ZMod.stdAddChar t let q := fun (i j : ZMod 71) => e (i^2 - i*j + j^2) let u : ℝ := (70 + Real.sqrt 4896) / 2 ∃ (F : ZMod 71 → ZMod 71 → ℂ) (τ : ℂ →+* ℂ), F 0 0 = ((Real.sqrt u : ℂ) ^ 3) ∧ (∀ i j, (i, j) ≠ (0, 0) → F i j * F (-i) (-j) = (q i j)⁻¹) ∧ (∀ r s, (71 : ℂ)⁻¹ * ∑ i, ∑ j, F i j * F (r-i) (s-j) * q i j * e (-i*r+j*(r-s)) = (Real.sqrt 68 : ℂ) * F r s + if (r,s) =
+## OpenQuantumProblem35.ame_10_10_open.R1.H1 
+   ∃ ψ : StateVector 10 10, IsNormalized ψ ∧ ∀ (a b : Config 10 10), let wt := (Finset.univ.filter fun j : Fin 10 => (a j).1 ≠ 0 ∨ (b j).1 ≠ 0).card 1 ≤ wt → wt ≤ 5 → ∑ x : Config 10 10, star (ψ x) * (∏ j : Fin 10, Complex.exp (2 * Real.pi * Complex.I * (((b j).1 * (x j).1 : ℕ) : ℂ) / (10 : ℂ))) * ψ (fun j => ⟨((x j).1 + (a j).1) % 10, Nat.mod_lt _ (by decide)⟩) = 0
+## OpenQuantumProblem35.ame_8_10_open.R1.H1 
+   ∃ ψ : StateVector 8 10, IsNormalized ψ ∧ ∀ (a b : Config 8 10), let wt := (Finset.univ.filter fun j : Fin 8 => (a j).1 ≠ 0 ∨ (b j).1 ≠ 0).card 1 ≤ wt → wt ≤ 4 → ∑ x : Config 8 10, star (ψ x) * (∏ j : Fin 8, Complex.exp (2 * Real.pi * Complex.I * (((b j).1 * (x j).1 : ℕ) : ℂ) / (10 : ℂ))) * ψ (fun j => ⟨((x j).1 + (a j).1) % 10, Nat.mod_lt _ (by decide)⟩) = 0
+## opg-2-accessibility-of-primes.R1.H1.R1.H2 
+   ∀ k : ℕ, 1 ≤ k → ∃ (F : Finset ℕ) (w : ℕ → ℝ), (∀ p ∈ F, p.Prime) ∧ (∑ p ∈ F, w p = 1) ∧ ∀ θ : ℝ, 0 ≤ θ → θ ≤ 1 / 2 → -1 ≤ (k : ℝ) * ∑ p ∈ F, w p * Real.cos (2 * Real.pi * ((p - 1 : ℕ) : ℝ) * θ)
+## opg-2-accessibility-of-primes.R1.H2.R1.H1 
+   ∀ n : ℕ, 6 ≤ n → n ≤ 100 → ∃ (F : Finset ℕ) (w : ℕ → ℝ), (∀ p ∈ F, p.Prime) ∧ (∑ p ∈ F, w p = 1) ∧ ∀ θ : ℝ, -(1 / (n : ℝ)) ≤ ∑ p ∈ F, w p * Real.cos (2 * Real.pi * ((p + 1 : ℕ) : ℝ) * θ)
+## opg-2-accessibility-of-primes.R1.H2.R1.H2 
+   ∀ n : ℕ, 100 < n → ∃ (F : Finset ℕ) (w : ℕ → ℝ), (∀ p ∈ F, p.Prime) ∧ (∑ p ∈ F, w p = 1) ∧ ∀ θ : ℝ, -(1 / (n : ℝ)) ≤ ∑ p ∈ F, w p * Real.cos (2 * Real.pi * ((p + 1 : ℕ) : ℝ) * θ)
+## opg-average-diameter-of-a-bounded-cell-of-a-simple-arrangement.R1.H2 
+   ∀ (d n : ℕ), 3 ≤ d → d + 3 ≤ n → ∀ A : Arrangement d n, A.Simple → (∑ σ ∈ Finset.univ.filter A.IsBoundedCell, A.cellDiam σ) ≤ d * (Finset.univ.filter A.IsBoundedCell).card
+## opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H2 
+   ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], IsKVertexConnected G 3 → G.IsRegularOfDegree 3 → IsPlanar G → ¬ G.IsHamiltonian → HasHamiltonDecomposition (G □ (⊤ : SimpleGraph (Fin 2)))
+## opg-even-vs-odd-latin-squares.R1.H3.R1.H1 
+   ∀ r p : ℕ, 1 ≤ r → p.Prime → Odd p → 26 ≤ 2 ^ r * p → ¬ (2 ^ r * p - 1).Prime → ¬ (2 ^ r * p + 1).Prime → let FDp := {L : LatinSquare p // ∀ i : Fin p, (L.val i i).val = 0} let FDn := {L : LatinSquare (2 ^ r * p) // ∀ i : Fin (2 ^ r * p), (L.val i i).val = 0} (((Nat.card {L : FDp // sign L.val = 1} : ℤ) - (Nat.card {L : FDp // sign L.val = -1} : ℤ)) ≡ (-1 : ℤ) ^ ((p - 1) / 2) * ((p - 1).factorial 
+## opg-jones-conjecture.R1.H1.R1.H1 
+   ∀ (V : Type) [Fintype V] (G : SimpleGraph V), IsPlanar G → G.Preconnected → (∀ e ∈ G.edgeSet, ¬ G.IsBridge e) → ¬ G.IsAcyclic → (∀ v₀ : V, ¬ (G.induce (({v₀} : Set V)ᶜ)).IsAcyclic) → cyclePackingNumber G = 1 → feedbackVertexNumber G ≤ 2 * cyclePackingNumber G
+## opg-jones-conjecture.R1.H1.R1.H2 
+   ∀ (V : Type) [Fintype V] (G : SimpleGraph V), IsPlanar G → G.Preconnected → (∀ e ∈ G.edgeSet, ¬ G.IsBridge e) → ¬ G.IsAcyclic → (∀ v₀ : V, ¬ (G.induce (({v₀} : Set V)ᶜ)).IsAcyclic) → 2 ≤ cyclePackingNumber G → feedbackVertexNumber G ≤ 2 * cyclePackingNumber G
+## opg-olsons-conjecture.R1.H2.R1.H1 
+   ∀ (G : Type) [Group G] [Fintype G] (m : ℕ), Fintype.card G = m → 6 ≤ m → ¬ m.Prime → (¬ ∃ p : ℕ, p.Prime ∧ m = p ^ 2) → (¬ ∀ x y : G, x * y = y * x) → Group.IsSolvable G → ∀ a : Fin (2 * m - 1) → G, (∀ x : G, ∀ [DecidableEq G], (Finset.univ.filter fun i => a i = x).card < m) → ∃ j : Fin m → Fin (2 * m - 1), StrictMono j ∧ (List.ofFn fun i => a (j i)).prod = 1
+## opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2.R1.H2 
+   ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj] (k : ℕ), Fintype.card V = 3 * k → G.IsRegularOfDegree 3 → IsKConnected G 3 → (¬ ∃ f : ℕ → V, (∀ v : V, ∃! i : ℕ, i < Fintype.card V ∧ f i = v) ∧ ∀ i : ℕ, i + 1 < Fintype.card V → G.Adj (f i) (f (i + 1))) → HasP3Partition G k
+## opg-rendezvous-on-a-line.R1.H1 
+   (17 / 4 : ℝ≥0∞) ≤ OMA.S_opg_rendezvous_on_a_line.rendezvousValue
+## opg-rendezvous-on-a-line.R1.H2 
+   OMA.S_opg_rendezvous_on_a_line.rendezvousValue ≤ (17 / 4 : ℝ≥0∞)
+## opg-splitting-a-digraph-with-minimum-outdegree-constraints.R1.H1 
+   ∃ r : ℕ, 32 ≤ r ∧ ∀ (V : Type) [Fintype V] [DecidableEq V] [Nonempty V] (D : Digraph V) [DecidableRel D.Adj], (∀ v, ¬ D.Adj v v) → (∀ v, (univ.filter (D.Adj v)).card = r) → (∃ L : Finset V, ∀ x y, D.Adj x y → (x ∈ L ↔ y ∉ L)) → 2^r ≤ 2 * Fintype.card V * (1+r) → (∃ z, 2^r < 6*(r+1)*(r*(univ.filter (fun v => D.Adj v z)).card+1)) → ∃ P Q : Finset V, P.Nonempty ∧ Q.Nonempty ∧ Disjoint P Q ∧ (∀ v ∈ P,
+## opg-the-large-sets-conjecture.R1.H2.R1.H1 
+   ∀ L : Set ℕ, (∀ d ∈ L, 0 < d) → (¬ ∃ d₀ > 0, ∀ k > 0, k * d₀ ∈ L) → ¬ BddAbove L → (∀ p : ℕ, p.Prime → ∃ d ∈ L, p ∣ d) → IsLarge L 2 → IsLarge L 3
+## opg-the-large-sets-conjecture.R1.H2.R1.H2 
+   ∀ L : Set ℕ, (∀ d ∈ L, 0 < d) → (¬ ∃ d₀ > 0, ∀ k > 0, k * d₀ ∈ L) → ¬ BddAbove L → (∀ p : ℕ, p.Prime → ∃ d ∈ L, p ∣ d) → IsLarge L 2 → ∀ r : ℕ, 4 ≤ r → IsLarge L r
+## opg-wide-partition-conjecture.R1.H1 
+   ∀ (n : ℕ) (lam : Nat.Partition n), IsLatin lam.parts → IsWide lam.parts
+## opg-wide-partition-conjecture.R1.H2 
+   ∀ (n : ℕ) (lam : Nat.Partition n), (∀ p ∈ lam.parts, Multiset.card lam.parts ≤ p) → IsLatin lam.parts
+## opg-wide-partition-conjecture.R1.H3 
+   ∀ (n : ℕ) (lam : Nat.Partition n), IsWide lam.parts → lam.parts.toFinset.card ≤ 3 → IsLatin lam.parts
+## opg-wide-partition-conjecture.R1.H4 
+   ∀ (n : ℕ) (lam : Nat.Partition n), IsWide lam.parts → 3 < lam.parts.toFinset.card → (∃ p ∈ lam.parts, p < Multiset.card lam.parts) → IsLatin lam.parts
+## PartitionParity.bellaiche_nicolas.even_explicit.R1.H2 
+   by classical exact ∀ x : ℝ, 3 ≤ x → 16.4 ≤ log (log x) → let Δ : PowerSeries (ZMod 2) := PowerSeries.mk fun n => if ∃ m : ℕ, Odd m ∧ n = m^2 then 1 else 0 ∃ d : ℕ, let b := (2 : ℝ)^d let k : ℕ := (2^d-1)/3 let β := sqrt (3*b/(2*x)) let W := ({n : ℕ | (n : ℝ) ≤ 8*x+k ∧ (Δ^k).coeff n ≠ 0}.ncard : ℝ) 0.335 * log (log x) ≤ sqrt b ∧ β ≤ 0.001 ∧ W ≤ (3.29 * (8 + 0.001) * x) / ((1 - 0.335) * (log (8*x)) 
+## PartitionParity.subbarao.odd.R1.H1.R1.H1 
+   ∀ (A B u r₀ : ℕ), 3 ≤ A → 1 ≤ B → u.Coprime 6 → r₀ < 2 ^ A * 3 ^ B * u → ∃ n : ℕ, n ≡ r₀ [MOD 2 ^ A * 3 ^ B * u] ∧ Odd (Nat.partitionNumber n)
+## PartitionParity.subbarao.odd.R1.H1.R1.H2 
+   let pent : PowerSeries (ZMod 2) := PowerSeries.mk fun m => if ∃ k : ℤ, 2 * (m : ℤ) = k * (3 * k - 1) then 1 else 0 ∀ m : ℕ, PowerSeries.coeff m (pent ^ 3) = if ∃ j : ℕ, 2 * m = j * (j + 1) then 1 else 0
+## PartitionParity.subbarao.odd.R1.H1.R1.H3 
+   let pent : PowerSeries (ZMod 2) := PowerSeries.mk fun m => if ∃ k : ℤ, 2 * (m : ℤ) = k * (3 * k - 1) then 1 else 0 let delta : PowerSeries (ZMod 2) := PowerSeries.X * pent ^ 24 ∀ (r₀ t : ℕ), 0 < t → r₀ < t → ∃ (K L : ℕ) (k : ℤ) (F : CuspForm (↑(CongruenceSubgroup.Gamma1 L) : Subgroup (GL (Fin 2) ℝ)) k) (b : ℕ → ℤ), 0 < L ∧ (∀ m : ℕ, (UpperHalfPlane.qExpansion 1 F).coeff m = (b m : ℂ)) ∧ (∀ M : ℕ, 
+## PartitionParity.subbarao.odd.R1.H1.R1.H4 
+   ∀ (L : ℕ), 0 < L → ∀ (k : ℤ) (F : CuspForm (↑(CongruenceSubgroup.Gamma1 L) : Subgroup (GL (Fin 2) ℝ)) k) (b : ℕ → ℤ), (∀ m : ℕ, (UpperHalfPlane.qExpansion 1 F).coeff m = (b m : ℂ)) → {q : ℕ | Squarefree q ∧ ∃ y : ℕ, 0 < y ∧ Odd (b (q * y ^ 2))}.Infinite → ∃ (r₁ : ℕ) (c₀ : ℝ), 1 ≤ r₁ ∧ 0 < c₀ ∧ ∀ᶠ Y : ℝ in atTop, c₀ * Y / Real.log Y ≤ ({p : ℕ | (p : ℝ) ≤ Y ∧ Nat.Prime p ∧ Odd (b (r₁ * p))}.ncard : 
+## Selfridge.selfridge_seq_conjecture.R1.H2.R1.H2 
+   ∃ n : ℕ, 13 ≤ n ∧ ∃ ps es : Fin 7 → ℕ, (∀ i : Fin 7, (ps i).Prime ∧ (es i = 0 ∨ 2 ^ (n + 2) ∣ ps i - 1)) ∧ 2 ^ (2 ^ n) + 1 = ∏ i : Fin 7, (ps i) ^ (es i)
+## SierpinskiNumber.prime_sierpinski_problem.R1.H1.R1.H2.R1.H4 
+   ∀ k ∈ ([3061,5297,5897,7013,8423,10223,19249,25819,27653,28433,37561,39079,44131,46187, 46471,54767,60443,62761,64007,69109,71671,77899,87743,101869,102259,106853,112097,115561, 118081,118249,122149,128239,128449,132439,135887,142099,147391,149183,152183,159503,161957,169639, 172127,172157,173933,177421,179581,181639,183091,184609,185993,191537,196307,197753,198647,199037, 203761,206821,212671,214
+## SierpinskiNumber.prime_sierpinski_problem.R1.H3.R1.H2 
+   ∀ k ∈ ({67607, 79817, 152267, 222113} : Finset ℕ), ∃ n a : ℕ, 18 ≤ n ∧ Odd n ∧ (k * 2 ^ n + 1) ∣ a ^ (k * 2 ^ (n - 1)) + 1
+## SkewesNumber.skewes_crossover_known_bounds.R1.H1 
+   ∀ n : ℕ, 2 ≤ n → n ≤ 10 ^ 19 → (Nat.primeCounting n : ℝ) < Real.logIntegral (n : ℝ)
+## SkewesNumber.skewes_crossover_known_bounds.R1.H2 
+   ∃ n : ℕ, 2 ≤ n ∧ (n : ℝ) < Real.exp (72795134 / 100000) ∧ Real.logIntegral (n : ℝ) < (Nat.primeCounting n : ℝ)
+## SnakeInBox.snake_small_dimensions.R1.H2.R1.H2 
+   ∀ {a b : Finset (Fin 7)} (p : (Hypercube 7).Walk a b), p.IsPath → p.toSubgraph.IsInduced → p.length = 51 → (∀ i : Fin 7, ∃ j k, j ≠ k ∧ (j < p.length ∧ decide (i ∈ p.getVert j) ≠ decide (i ∈ p.getVert (j+1))) ∧ (k < p.length ∧ decide (i ∈ p.getVert k) ≠ decide (i ∈ p.getVert (k+1)))) → False
+## SnakeInBox.snake_small_dimensions.R1.H3.R1.H2 
+   ∀ {a b : Finset (Fin 8)} (p : (Hypercube 8).Walk a b), p.IsPath → p.toSubgraph.IsInduced → p.length = 99 → (∀ i : Fin 8, ∃ j k, j ≠ k ∧ (j < p.length ∧ decide (i ∈ p.getVert j) ≠ decide (i ∈ p.getVert (j+1))) ∧ (k < p.length ∧ decide (i ∈ p.getVert k) ≠ decide (i ∈ p.getVert (k+1)))) → False
+## Transcendental.pi_pow_pi_pow_pi_pow_pi_not_integer.R1.H2 
+   ∀ z : Fin 3 → ℂ, LinearIndependent ℚ z → ((3 : ℕ) : Cardinal) ≤ Algebra.trdeg ℚ (adjoin ℚ (Set.range z ∪ Set.range (Complex.exp ∘ z)))
+## Transcendental.pi_pow_pi_pow_pi_pow_pi_not_integer.R1.H3 
+   ∀ z : Fin 4 → ℂ, LinearIndependent ℚ z → ((4 : ℕ) : Cardinal) ≤ Algebra.trdeg ℚ (adjoin ℚ (Set.range z ∪ Set.range (Complex.exp ∘ z)))
+## WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.H2 
+   ∀ (X : Type) (_ : TopologicalSpace X), T35Space X → WeaklyFirstCountable.WeaklyFirstCountableTopology X → WeaklyFirstCountable.HasCountableSouslinNumber X → ¬ TopologicalSpace.MetrizableSpace X → #X ≤ 𝔠
+## WieferichMirimanoffPrime.isMirimanoffPrime_iff.R1.H2.R1.H1 
+   ∀ p : ℕ, 970000000000000 ≤ p → p.Prime → let d := orderOf (3 : ZMod p) 33 ≤ d → Odd d → d ∣ (p - 1) / 2 → IsSquare (3 : ZMod p) → p ^ 2 ∣ 3 ^ d - 1 → False
+## wp-algebraically-closed.R1.H1 
+   ∀ (K : Type) [Field K] [Ring.CompatibleRing K] [CharZero K] [Infinite K], IsMinimalField K → (∀ r : K → K → Prop, (Set.univ : Set K).Definable₂ ring {p | r p.1 p.2} → ((∀ᶠ x in cofinite, ∀ᶠ y in cofinite, r x y) ↔ (∀ᶠ y in cofinite, ∀ᶠ x in cofinite, r x y))) → IsAlgClosed K
+## wp-algebraically-closed.R1.H2 
+   ∀ (K : Type) [Field K] [Ring.CompatibleRing K] [CharZero K] [Infinite K], Countable K → IsMinimalField K → ∀ r : K → K → Prop, (Set.univ : Set K).Definable₂ ring {p | r p.1 p.2} → (∀ x, ¬ r x x) → (∀ ⦃x y z⦄, r x y → r y z → r x z) → (∀ x, ∀ᶠ y in cofinite, r x y) → False
+## wp-are-the-nim-sequences-of-all-finite-octal-games-eventually-periodic.R1.H2 
+   ∀ d : ℕ → ℕ, IsFiniteOctal d → d 0 = 4 → ∃ p : ℕ, 0 < p ∧ ∃ N : ℕ, ∀ n : ℕ, N ≤ n → nimValue d (n + p) = nimValue d n
+## wpc-frame-stewart-conjecture.R1.H2 
+   ∀ p n : ℕ, 5 ≤ p → p.choose 2 < n → (p + 1).choose 3 < n → fs p n ≤ optMoves p n
+## wp-decidable.R1.H1 
+   (∀ (p : ℕ) [Fact p.Prime], hasDecidableTheory (LaurentSeries (ZMod p)))
+## wp-decidable.R1.H2 
+   (hasDecidableTheory (RatFunc ℂ))
+## wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1 
+   ∀ (d : ℕ), 3 ≤ d → d ≤ 5 → ∀ (v : Fin (d + 1) → EuclideanSpace ℝ (Fin d)), AffineIndependent ℝ v → ∃ (k : ℕ) (T : Fin k → Set (EuclideanSpace ℝ (Fin d))), (∀ i, IsOrthoscheme (T i)) ∧ (⋃ i, T i) = convexHull ℝ (Set.range v) ∧ ∀ i j, i ≠ j → Disjoint (interior (T i)) (interior (T j))
+## wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2 
+   ∀ (d : ℕ), 6 ≤ d → ∀ (v : Fin (d + 1) → EuclideanSpace ℝ (Fin d)), AffineIndependent ℝ v → ∃ (k : ℕ) (T : Fin k → Set (EuclideanSpace ℝ (Fin d))), (∀ i, IsOrthoscheme (T i)) ∧ (⋃ i, T i) = convexHull ℝ (Set.range v) ∧ ∀ i j, i ≠ j → Disjoint (interior (T i)) (interior (T j))
+## wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1.H2 
+   let step := fun x : ℚ => x - 1 / ((sInf {d : ℕ | Odd d ∧ 1 / (d : ℚ) ≤ x} : ℕ) : ℚ) ∀ x : ℚ, 0 < x → x < 1 / 3 → Odd x.den → 2 < x.num → Even x.num.natAbs → let d := sInf {d : ℕ | Odd d ∧ 1 / (d : ℚ) ≤ x} x.den + x.num.natAbs < x.num.natAbs * d → Nat.Coprime x.den d → ∃ k : ℕ, ((step^[k]) x).num.natAbs < x.num.natAbs
+## wp-earth-moon-problem.R1.H2 
+   ∀ k ∈ {k : ℕ∞ | ∃ (V : Type) (_ : Fintype V) (G : SimpleGraph V), IsBiplanar G ∧ G.chromaticNumber = k}, k ≤ 11
+## wp-erdos-mollin-walsh-conjecture.R1.H1.R1.H2 
+   ∀ d : ℕ, Squarefree d → d % 8 = 7 → ∀ a : Pell.Solution₁ (d : ℤ), Pell.IsFundamental a → (d : ℤ) ∣ a.y → (4 : ℤ) ∣ a.x → ∀ d₁ d₂ r s : ℕ, d₁ * d₂ = d → Nat.Coprime d₁ d₂ → d₁ % 4 = 3 → d₂ % 4 = 1 → 5 ≤ d₂ → 0 < r → 0 < s → a.x.toNat - 1 = d₁ ^ 3 * r ^ 2 → a.x.toNat + 1 = d₂ ^ 3 * s ^ 2 → d₁ ^ 3 * r ^ 2 + 2 = d₂ ^ 3 * s ^ 2 → ¬ Powerful a.x.toNat
+## wp-erdos-mollin-walsh-conjecture.R1.H2.R1.H1 
+   ∀ d : ℕ, Squarefree d → d % 8 = 7 → ∀ a : Pell.Solution₁ (d : ℤ), Pell.IsFundamental a → ∀ j : ℕ, 0 < j → (d : ℤ) ∣ (2 * (j : ℤ) + 1) * a.y → (4 : ℤ) ∣ (a ^ (2 * j + 1)).x → ∀ r s : ℕ, 0 < r → 0 < s → (a ^ (2 * j + 1)).x.toNat - 1 = d ^ 3 * r ^ 2 → (a ^ (2 * j + 1)).x.toNat + 1 = s ^ 2 → d ^ 3 * r ^ 2 + 2 = s ^ 2 → ¬ Powerful (a ^ (2 * j + 1)).x.toNat
+## wp-kusner-conjecture.R2.H2.R1.H1 
+   ∀ d : ℕ, 1 ≤ d → ∀ S : Finset (Fin d → ℝ), S.card = 2*d+1 → (∀ i : Fin d, 2*d < 2 + ∑ j ∈ Finset.univ.erase i, ((S.image (fun p => p j)).card - 1)) → ∀ k : ℕ, 4 ≤ k → (∀ p ∈ S, ∀ i, ∃ z : Fin (2*k+1), p i = z.val) → (∀ p ∈ S, ∀ q ∈ S, p ≠ q → l1dist p q = 2*(k:ℝ)) → False
+## wp-kusner-conjecture.R2.H2.R1.H2 
+   ∀ n : ℕ, ∀ S : Finset (Fin (n+3) → ℝ), S.card = 2*(n+3)+1 → (∀ i : Fin (n+3), 2*(n+3) < 2 + ∑ j ∈ Finset.univ.erase i, ((S.image (fun p => p j)).card - 1)) → (∀ p ∈ S, ∀ i, ∃ z : Fin 7, p i = z.val) → (∀ p ∈ S, ∀ q ∈ S, p ≠ q → l1dist p q = 6) → (∀ T ⊆ S, S.card ≤ T.card + 2 → ∀ (x t u : (Fin (n+3) → ℝ) → ℤ) (g : (Fin (n+3) → ℝ) → Fin n → ℝ), (∀ p ∈ T, |x p| + |t p| + |u p| = |x p-4| + |t p-1| + |
+## wp-vertex-coloring-game.R1.H2.R1.H1 
+   ∀ (n : ℕ) (G : SimpleGraph (Fin n)) [DecidableRel G.Adj], 5 ≤ n → (∃ f : Fin n → Fin 3, ∀ u v, G.Adj u v → f u ≠ f v) → HasDenseCore G 4 → AliceWinsFrom G 3 .alice (fun _ ↦ none) → AliceWinsFrom G 4 .alice (fun _ ↦ none)
+## WrittenOnTheWallII.GraphConjecture40.conjecture40.R2.H1.R1.H1 
+   ∀ (V : Type) [Fintype V] [DecidableEq V] (adj : V → V → Prop) [DecidableRel adj], (∀ v, ¬ adj v v) → 3 ≤ Fintype.card V → (∀ P : List V, P.Nodup → P.IsChain adj → ∃ v, v ∉ P) → (∃ P : Fin 2 → List V, (∀ i, (P i).Nodup ∧ (P i).IsChain adj) ∧ ∀ v, ∃! i, v ∈ P i) → (∀ u, 2 ≤ (Finset.univ.filter (fun v => adj u v)).card) → (∀ v, 2 ≤ (Finset.univ.filter (fun u => adj u v)).card) → (∀ U : Finset V, U.No
+## WrittenOnTheWallII.GraphConjecture40.conjecture40.R2.H1.R1.H2 
+   ∀ (V : Type) [Fintype V] [DecidableEq V] (adj : V → V → Prop) [DecidableRel adj] (r : ℕ), 3 ≤ r → (∀ v, ¬ adj v v) → (∃ P : Fin r → List V, (∀ i, (P i).Nodup ∧ (P i).IsChain adj) ∧ ∀ v, ∃! i, v ∈ P i) → (∀ k < r, ¬ ∃ P : Fin k → List V, (∀ i, (P i).Nodup ∧ (P i).IsChain adj) ∧ ∀ v, ∃! i, v ∈ P i) → (∀ u, (Finset.univ.filter (fun v => adj u v)).card ≠ 1) → (∀ v, (Finset.univ.filter (fun u => adj u 

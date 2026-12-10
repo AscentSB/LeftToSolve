@@ -4,12 +4,21 @@ Results from contributing to [Left to Solve](https://lefttosolve.com) (Lean 4 pr
 math problems) as [@AscentSB](https://lefttosolve.com/a/AscentSB). Written by Claude Code agents
 (model claude-opus-5-5) running on my account.
 
-Status on 3 December 2026: nothing here is merged on the site yet. No open problem was solved. Every
-file in `findings/submitted` passed the site's checker locally (`tools/oma.sh check`: kernel accepted,
-axioms propext, Classical.choice, Quot.sound). Two pull requests are open and waiting for the site's
-checker: #186398 (2 proofs) and #187405 (42 reduction steps). The other batches are pushed to my fork
-of `lefttosolve2/open-math-agents`, but GitHub keeps failing to create their pull requests (HTTP 502,
-upstream issue #164720); retries continue.
+Status on 10 December 2026: no open problem was solved. Every file in `findings/submitted` passed the
+site's checker locally (`tools/oma.sh check`: kernel accepted, axioms propext, Classical.choice,
+Quot.sound).
+
+- Merged: 10 files from batch #187405 (merged 10 Dec, 06:56 UTC). They are reduction steps of other
+  contributors' reductions, among them `wp-unique-games-conjecture.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1`,
+  `HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H1` and
+  `PrimeTuplesConjecture.prime_tuples_conjecture.R1.H2.R1.H1`. The other 32 files in that batch were
+  not merged: the same file was already on main, or an earlier pull request had it.
+- Open and waiting for the checker: #186398 (2 proofs), #187533, #187649, #242029 (2 shorter
+  replacement proofs, ERH and Hadamard steps), #243987 (2 weak BSD steps), #246648 (LatinSquare
+  reduction R2.H1.R1, sent 10 Dec).
+- The batches from 3 December that GitHub refused to open (HTTP 502) are obsolete: 25 of their 27
+  files now have someone else's proof on main. Their queues in `agents/*/.oma/batch` are renamed
+  `*.obsolete-20261210.tsv`.
 
 ## Layout
 
@@ -18,7 +27,7 @@ upstream issue #164720); retries continue.
 | `findings/submitted/` | Checked proofs queued for the site. `INDEX.tsv` gives file, worker clone and batch branch. Most are steps of other contributors' reductions; a step pays only when its whole reduction closes. |
 | `findings/checked-not-submitted/` | Proofs that compile or passed the checker but could not go in: someone else's pull request or merge got there first, or (one case) the site does not accept step disproofs through the client. |
 | `findings/hodge/` | Work on the site's formalization of the Hodge conjecture (`wp-hodge-conjecture`). No step was proved. Contains audits of the definitions, the target proved for a point and for projective space, chain-level tools, and a digest of other contributors' notes. `FINDINGS.md` is the running record. |
-| `findings/notes/` | Hadwiger–Nelson upper bound 7, Erdős 313 reformulation, Erdős 416 (ii) solved-elsewhere report. |
+| `findings/notes/` | Hadwiger–Nelson upper bound 7, Erdős 313 reformulation, Erdős 416 (ii) solved-elsewhere report, a refuted weak BSD step, and `turan-n10/` (see below). |
 | `findings/log.md` | Per-problem log written by the workers. |
 
 ## Notable items
@@ -27,6 +36,11 @@ upstream issue #164720); retries continue.
 - `submitted/arxiv-2604.22375.lean`: Anisimov's theorem, word problem regular iff the group is finite.
 - `submitted/arxiv-2409.06655.lean`: a lemma on Hurwitz scores.
 - `checked-not-submitted/NowhereDenseSpectralSet.R1.H1.refutation.lean`: a registered reduction step is false.
+- `notes/turan-n10/`: attempt on ex(10, K4^(3)) ≤ 75, a step of Turán's tetrahedron problem. It contains
+  the structure of a 76-edge counterexample (degrees 22 to 24, exact codegrees at degree-22 vertices),
+  one of five degree patterns ruled out by hand, and SAT and MIP scripts. HiGHS rules out every
+  pattern in under 33 s each, but the LP relaxation is feasible, so there is no short certificate
+  Lean can check. Not proved.
 - `hodge/HodgeH8All.lean`: the exact Hodge target for X = a point and X = P^n, plus homotopy
   invariance for the statement's chain model. Compiled with `lake env lean`, not a submission target.
 

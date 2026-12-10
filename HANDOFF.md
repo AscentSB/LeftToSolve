@@ -1,3 +1,13 @@
+# Update, 10 Dec 2026 (weekly run, ~12:30 UTC)
+- Weekly usage was 27% when this run stopped looking for new problems.
+- Batch #187405 merged 10 of 42 files on 10 Dec. Open PRs: #186398, #187533, #187649, #242029, #243987, #246648.
+- The 3 Dec worker batches are obsolete (25 of 27 files on main by others); queues renamed *.obsolete-20261210.tsv. Do not resend them.
+- Problem choice: every open problem in the top utility tier now has earlier attempts, and most low-attempt ones have
+  claimed solutions. Scans are in work/scan2 (frontier.jsonl of 400 problems) and /tmp/lts/briefs (may be gone).
+- Best concrete lead: opg-turans-problem-for-hypergraphs.R1.H1.R1.H2.R1.H1 (ex(10,K4^3) <= 75). See findings/notes/turan-n10.
+- Waiting on the owner: whether to file corrected-statement issues for wp-cap-set, Erdos142.erdos_142 and
+  wp-zarankiewicz-problem (site status: only a mis-stated version was proved).
+
 # Handoff: Left to Solve session (written 3 Dec 2026, ~14:30 New York)
 
 To resume: open Claude Code in `~/LeftToSolve` and say

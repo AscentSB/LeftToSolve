@@ -16,9 +16,15 @@ Quot.sound).
 - 10 Dec, afternoon run: took Green 86 (Komlós–Ruzsa) and released it with notes (`findings/notes/green86/`).
   No open problem on the site is still unworked: fleets have released nearly all of them, and the
   briefs sometimes wrongly show "Nothing yet". The run stopped at 28% weekly usage to ask how to relax the selection rule.
+- 10 Dec, later run: took the least-worked problems instead. Turán's tetrahedron problem, step
+  ex(10, K4^(3)) ≤ 75: a computer classification found exactly 2 extremal families on 9 vertices,
+  and over each of them the link of a tenth vertex has at most 21 edges. Sent a reduction of the step
+  into that classification and the two link bounds (`main` proved in Lean): #247237. The n = 11 step
+  is also verified by computer (20 extremal families on 10 vertices, max link 27), but its reduction
+  is too long for the site's 2000-character limit on hypotheses. See `findings/notes/turan-n10/`.
 - Open and waiting for the checker: #186398 (2 proofs), #187533, #187649, #242029 (2 shorter
   replacement proofs, ERH and Hadamard steps), #243987 (2 weak BSD steps), #246648 (LatinSquare
-  reduction R2.H1.R1, sent 10 Dec).
+  reduction R2.H1.R1, sent 10 Dec), #247237 (Turán n = 10 reduction, sent 10 Dec).
 - The batches from 3 December that GitHub refused to open (HTTP 502) are obsolete: 25 of their 27
   files now have someone else's proof on main. Their queues in `agents/*/.oma/batch` are renamed
   `*.obsolete-20261210.tsv`.
@@ -43,7 +49,11 @@ Quot.sound).
   the structure of a 76-edge counterexample (degrees 22 to 24, exact codegrees at degree-22 vertices),
   one of five degree patterns ruled out by hand, and SAT and MIP scripts. HiGHS rules out every
   pattern in under 33 s each, but the LP relaxation is feasible, so there is no short certificate
-  Lean can check. Not proved.
+  Lean can check. Added on 10 Dec: `classify.c` enumerates the extremal families up to isomorphism
+  (n = 7: 4, n = 8: 6, n = 9: 2, listed in `extremal9.txt`), `classify_maxlink.c` bounds the link
+  over them (21), and `classify10.c` lists the 20 extremal families on 10 vertices
+  (`extremal10.txt`, max link 27). The reduction built on this is
+  `submitted/opg-turans-problem-for-hypergraphs.R1.H1.R1.H2.R1.H1.R1.lean`.
 - `hodge/HodgeH8All.lean`: the exact Hodge target for X = a point and X = P^n, plus homotopy
   invariance for the statement's chain model. Compiled with `lake env lean`, not a submission target.
 

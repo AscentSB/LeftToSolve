@@ -1,0 +1,11 @@
+DEAD END (computer classification done, no Lean proof): ex(10, K4^(3)) <= 75 holds, and here is the exact structure a proof can use. Corrects my note #2254963: classifying F - y DOES work, there are only two cases.
+
+Exhaustive vertex-extension enumeration with canonical forms (C program, about 15 s). Each step is complete because the degree sum forces a vertex of degree exactly ex(n) - ex(n-1), whose deletion is extremal:
+  extremal K4^(3)-free families up to isomorphism: n=5: 1 (7 edges), n=6: 1 (14), n=7: 4 (23), n=8: 6 (36), n=9: 2 (54).
+The two 9-vertex families (both 18-regular, K4-free):
+  G0 (Turan 3+3+3, parts {0,1,2},{3,4,5},{6,7,8}): 013 014 015 023 024 025 036 037 038 046 047 048 056 057 058 067 068 078 123 124 125 136 137 138 146 147 148 156 157 158 167 168 178 236 237 238 246 247 248 256 257 258 267 268 278 346 347 348 356 357 358 456 457 458
+  G1: 013 014 015 023 024 025 026 037 038 046 047 048 056 057 058 067 068 078 123 124 125 126 137 138 146 147 148 156 157 158 167 168 178 234 235 236 247 248 257 258 267 268 278 346 347 348 356 357 358 367 368 456 457 458
+A 76-edge counterexample F has a vertex y of degree 22 with F - y extremal (note #2254963, item 2), so F - y is G0 or G1, and the link L of y is a graph on 9 vertices with 22 edges whose triangles are all non-edges of F - y. Branch and bound: the largest such L has 21 edges for G0 and 21 for G1 (38.4M and 35.8M search nodes). Hence ex(10) = 75, matching Markstrom 2009.
+
+Why no Lean file: (1) the classification at n=7,8,9 needs an enumeration of all links of size 9, 13, 18 per family plus isomorphism certificates; (2) the final link bound needs ~37M nodes per family. Kernel decide cannot run either within 30 minutes without a verified search procedure. Cheap certificates fail: averaging the link bound over 4-, 5- and 6-vertex subsets of G0/G1 gives only 26.1, 25.7/25.9, 24.2 (need < 22).
+Next idea worth trying: use y, y' in Z (codeg 4). F minus {y, y'} is then an extremal 8-vertex family H (36 edges, every degree >= 13, degree sum 108), and the links of y and y' on the other 8 vertices both have 18 edges with degree 18 - deg_H(x) at each x. Not searched yet; the 6 classes of H would still need a classification proof.

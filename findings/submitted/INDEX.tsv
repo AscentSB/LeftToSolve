@@ -66,3 +66,4 @@ WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R4.H2.R2.H2.R1.H3.lean	open-math-agent
 ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean	open-math-agents	PR https://github.com/lefttosolve2/open-math-agents/pull/242029	
 Hadamard.HadamardConjecture.R1.H3.R1.H3.R1.H1.R1.H1.lean	open-math-agents	PR https://github.com/lefttosolve2/open-math-agents/pull/242029	
 LatinSquare.latinSquareNearTransversal.R2.H1.R1.lean	agents/a10 (re-checked in open-math-agents)	PR https://github.com/lefttosolve2/open-math-agents/pull/246648	
+opg-turans-problem-for-hypergraphs.R1.H1.R1.H2.R1.H1.R1.lean	open-math-agents	PR https://github.com/lefttosolve2/open-math-agents/pull/247237	

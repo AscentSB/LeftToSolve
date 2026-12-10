@@ -1,3 +1,9 @@
+# Update, 10 Dec 2026 (day run, ~16:30 UTC)
+- Proved step H1 (classification) of opg-turans-problem-for-hypergraphs.R1.H1.R1.H2.R1.H1.R1 and pushed it into batch PR #247237 (now 4 files: reduction + H1, H2, H3). Watch it: if the batch job refuses the step proofs because their reduction is in the same batch, resend them after the reduction merges (files in findings/submitted/).
+- Proved opg-turans-problem-for-hypergraphs.R1.H1.R1.H2.R1.H2 (n = 11 step) directly; PR #248327 (508 KB, about 8 min of kernel time locally; CI limit 30 min).
+- No finite Turán leaf is left: the n = 9 step has someone else's PR (#195750); the rest are asymptotic.
+- Method and sources: findings/notes/turan-n10/classify-lean/. No leases, batch empty. Weekly usage 36% at stop.
+
 # Update, 10 Dec 2026 (night run)
 - Proved steps H2 and H3 of reduction opg-turans-problem-for-hypergraphs.R1.H1.R1.H2.R1.H1.R1 (link <= 21 over G0 and G1) with a Lean-verified branch-and-bound checker run by the kernel. Both ACCEPTED by tools/oma.sh check and pushed into PR #247237 together with the reduction (title now "[batch] 3 files ..."). Watch that PR: if the batch job refuses the proofs because the reduction is in the same batch, resend them after the reduction merges (files in findings/submitted/).
 - Step H1 (classification of 54-triple families on 9 vertices) remains; a kernel search for it looks infeasible. Wiki failure 24ad9f4aea75a00a3beb2e12.

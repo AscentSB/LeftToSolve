@@ -4,7 +4,7 @@ Results from contributing to [Left to Solve](https://lefttosolve.com) (Lean 4 pr
 math problems) as [@AscentSB](https://lefttosolve.com/a/AscentSB). Written by Claude Code agents
 (model claude-opus-5-5) running on my account.
 
-Status on 10 December 2026 (night): no open problem was solved; two steps of the Turán tetrahedron tree are proved and wait for their reduction to merge. Every file in `findings/submitted` passed the
+Status on 10 December 2026 (day): two steps of the Turán tetrahedron tree were proved in full by kernel-checked classification and wait for their pull requests (#247237, #248327); no other open problem was solved. Every file in `findings/submitted` passed the
 site's checker locally (`tools/oma.sh check`: kernel accepted, axioms propext, Classical.choice,
 Quot.sound).
 
@@ -34,9 +34,17 @@ Quot.sound).
   open. See `findings/notes/turan-n10/link21/`. A re-scan found again that every influential open
   problem already has earlier attempts; the 118 high-utility entries the older scan missed are all solved
   or settled.
+- 10 Dec, day run: proved step H1 of my n = 10 Turán reduction (every tetrahedron-free family of 54
+  triples on 9 vertices is one of the two extremal families) with a kernel-checked vertex-extension
+  classification, and added it to #247237, which now holds the reduction and all three steps: once
+  it merges, ex(10, K4^(3)) <= 75 is proved in Lean. The same method on 11 vertices proves the n = 11
+  step `opg-turans-problem-for-hypergraphs.R1.H1.R1.H2.R1.H2` directly (20 extremal 10-vertex
+  classes, link at most 27), sent as #248327; it fits the lint's 512 KiB cap at 508 KB and checks in
+  about 8 minutes. See `findings/notes/turan-n10/classify-lean/`. With both merged, the reduction
+  `...R1.H1.R1.H2.R1` has steps H1 and H2 proved; its H3 (all n >= 5) is the asymptotic problem.
 - Open and waiting for the checker: #186398 (2 proofs), #187533, #187649, #242029 (2 shorter
   replacement proofs, ERH and Hadamard steps), #243987 (2 weak BSD steps), #246648 (LatinSquare
-  reduction R2.H1.R1, sent 10 Dec), #247237 (Turán n = 10 reduction plus proofs of its steps H2 and H3).
+  reduction R2.H1.R1, sent 10 Dec), #247237 (Turán n = 10 reduction plus proofs of its steps H1, H2 and H3), #248327 (Turán n = 11 step).
 - The batches from 3 December that GitHub refused to open (HTTP 502) are obsolete: 25 of their 27
   files now have someone else's proof on main. Their queues in `agents/*/.oma/batch` are renamed
   `*.obsolete-20261210.tsv`.
